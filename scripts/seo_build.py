@@ -61,7 +61,9 @@ def inline_partials() -> int:
             name: (ROOT / lang / "partials" / f"{name}.html").read_text(encoding="utf-8")
             for name in CONTAINERS
         }
-        for page in sorted((ROOT / lang).glob("*.html")):
+        # Top-level pages plus the product pages in de/produkte/ and en/products/
+        pages = [*(ROOT / lang).glob("*.html"), *(ROOT / lang).glob("produkte/*.html"), *(ROOT / lang).glob("products/*.html")]
+        for page in sorted(pages):
             html = page.read_text(encoding="utf-8")
             if is_stub(html):
                 continue

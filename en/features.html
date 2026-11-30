@@ -251,7 +251,7 @@
 </style>
   <link rel="stylesheet" href="/assets/orbi/core/orbi.css?v=20261106">
   <script type="module" src="/assets/orbi/orbi-site.js?v=20261106"></script>
-<link rel="stylesheet" href="/assets/css/tailwind.css?v=36a83d7211">
+<link rel="stylesheet" href="/assets/css/tailwind.css?v=7262423db9">
 </head>
   <body class="min-h-screen antialiased text-gray-900 bg-white overflow-x-hidden" style="font-family: Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica Neue, Arial;">
 
@@ -328,6 +328,36 @@
 
     <!-- Global Header -->
 <div id="site-header"><!-- partial:header:start -->
+<style id="pdm-style">
+#site-header > header{transition:border-color .2s}
+body.pdm-open #site-header > header{border-bottom-color:transparent}
+.pdm-btn{display:inline-flex;align-items:center;gap:.3rem;background:none;border:0;padding:0;cursor:pointer;font-family:'Geist',sans-serif;font-size:.875rem;font-weight:500;color:#4b5563;transition:color .2s}
+.pdm-btn:hover,body.pdm-open .pdm-btn{color:#0a0a0f}
+.pdm-btn svg{transition:transform .25s}
+body.pdm-open .pdm-btn svg{transform:rotate(180deg)}
+.pdm-panel{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid #e5e7eb;display:grid;grid-template-rows:0fr;transition:grid-template-rows .32s cubic-bezier(.2,.8,.2,1),border-color .2s;border-bottom-color:transparent;z-index:30}
+body.pdm-open .pdm-panel{grid-template-rows:1fr;border-bottom-color:#e5e7eb}
+.pdm-inner{overflow:hidden}
+.pdm-grid{display:grid;grid-template-columns:minmax(16rem,22rem) minmax(12rem,16rem);gap:2.5rem;padding:2.75rem 1.5rem 3.25rem;margin-left:calc(157px + 2.5rem + 1.5rem);opacity:0;transform:translateY(-8px);transition:opacity .2s,transform .3s cubic-bezier(.2,.8,.2,1)}
+@media (min-width:1024px){.pdm-grid{margin-left:calc(157px + 3rem - 4px)}}
+body.pdm-open .pdm-grid{opacity:1;transform:none;transition-delay:.08s}
+.pdm-h{font-family:'Geist',sans-serif;font-size:.875rem;color:#6b7280;margin:0 0 1.1rem}
+.pdm-big{display:inline-flex;align-items:flex-start;gap:.4rem;padding:.3rem 0;font-family:'Geist',sans-serif;font-size:2rem;font-weight:400;letter-spacing:-.03em;line-height:1.25;color:#0a0a0f;text-decoration:none;transition:opacity .2s,transform .25s cubic-bezier(.2,.8,.2,1)}
+.pdm-grid ul:hover .pdm-big{opacity:.38}
+.pdm-grid ul:hover .pdm-big:hover{opacity:1;transform:translateX(4px)}
+.pdm-big[aria-current]::after{content:'';width:.45rem;height:.45rem;border-radius:9999px;background:var(--ds-ai-gradient, linear-gradient(90deg,#3B82F6,#B47FFF,#FF7EAF));margin-top:.75rem}
+.pdm-small{display:inline-block;padding:.38rem 0;font-family:'Geist',sans-serif;font-size:.95rem;font-weight:500;color:#0a0a0f;text-decoration:none;transition:color .2s}
+.pdm-small:hover{color:#6b7280}
+.pdm-panel sup{font-size:.62rem;font-weight:500;letter-spacing:.02em;margin-left:.35rem;padding:.08rem .4rem;border-radius:9999px;background:#fef3c7;color:#92400e;vertical-align:super;position:relative;top:-.2em}
+.pdm-big sup{font-size:.68rem;top:0;align-self:center;margin-left:.7rem;letter-spacing:0}
+.pdm-veil{position:fixed;inset:0;z-index:19;background:rgba(150,150,155,.28);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s}
+body.pdm-open .pdm-veil{opacity:1;visibility:visible}
+@media (max-width:767px){.pdm-panel,.pdm-veil{display:none}}
+@media (prefers-reduced-motion:reduce){.pdm-panel,.pdm-grid,.pdm-big,.pdm-veil{transition:none}}
+.pdm-m{padding:.75rem .5rem 1rem}
+.pdm-m .pdm-h{margin:.9rem 0 .4rem;font-size:.8rem}
+.pdm-m .pdm-big{font-size:1.6rem}
+</style>
 <!-- Top Navigation -->
     <header class="relative z-20 border-b border-gray-100 bg-white">
       <div class="px-4 sm:px-6">
@@ -340,6 +370,7 @@
 
   <!-- Centered Navigation Group (Desktop) -->
   <nav class="hidden md:flex items-center gap-7 ml-10 lg:ml-12" style="position:relative; top:3px">
+    <button type="button" class="pdm-btn" id="pdm-btn" aria-expanded="false" aria-controls="pdm-panel">Products <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
     <a href="/en/demos.html" class="nav-link hover:text-blue-600 transition-colors group text-sm font-medium text-gray-600 font-geist relative">
       Demos
     </a>
@@ -414,11 +445,13 @@
   </div>
 </div>
       </div>
+      <div class="pdm-panel" id="pdm-panel"><div class="pdm-inner"><div class="pdm-grid"><div><p class="pdm-h">Explore products</p><ul><li><a class="pdm-big" href="/en/products/aitutor.html">AI Tutor</a></li><li><a class="pdm-big" href="/en/products/portal.html">Portal</a></li><li><a class="pdm-big" href="/en/products/creator.html">Creator</a></li><li><a class="pdm-big" href="/en/products/analytics.html">Analytics</a></li></ul></div><div><p class="pdm-h">Integration</p><ul><li><a class="pdm-small" href="/en/moodle-plugin.html">Moodle plugin</a></li><li><a class="pdm-small" href="/en/ilias-plugin.html">ILIAS plugin</a></li></ul></div></div></div></div>
       <!-- Mobile Menu -->
       <div id="mobileMenu" class="md:hidden hidden">
         <div class="px-4 sm:px-6">
           <div class="border-t border-gray-100"></div>
           <div class="py-3 space-y-1 divide-y divide-gray-100 border-b border-gray-100">
+            <div class="pdm-m"><p class="pdm-h">Explore products</p><ul><li><a class="pdm-big" href="/en/products/aitutor.html">AI Tutor</a></li><li><a class="pdm-big" href="/en/products/portal.html">Portal</a></li><li><a class="pdm-big" href="/en/products/creator.html">Creator</a></li><li><a class="pdm-big" href="/en/products/analytics.html">Analytics</a></li></ul><p class="pdm-h">Integration</p><ul><li><a class="pdm-small" href="/en/moodle-plugin.html">Moodle plugin</a></li><li><a class="pdm-small" href="/en/ilias-plugin.html">ILIAS plugin</a></li></ul></div>
             <a href="/en/demos.html" class="nav-link block hover:text-gray-900 text-sm text-gray-700 font-geist pt-3 pr-2 pb-3 pl-2">Demos</a>
             <a href="/en/pricing.html" class="nav-link block hover:text-gray-900 text-sm text-gray-700 font-geist pt-3 pr-2 pb-3 pl-2">Pricing</a>
             <a href="/en/features.html" class="block hover:text-gray-900 text-sm text-gray-700 font-geist pt-3 pr-2 pb-3 pl-2">Features</a>
@@ -430,6 +463,25 @@
         </div>
       </div>
     </header>
+<div class="pdm-veil" id="pdm-veil" aria-hidden="true"></div>
+<script>
+(function(){var b=document.getElementById('pdm-btn'),p=document.getElementById('pdm-panel'),v=document.getElementById('pdm-veil');if(!b||!p)return;
+var hdr=document.querySelector('#site-header > header'),t,o;
+function set(x){document.body.classList.toggle('pdm-open',x);b.setAttribute('aria-expanded',x)}
+var hov=matchMedia('(hover:hover)').matches;
+b.addEventListener('click',function(e){e.stopPropagation();set(!document.body.classList.contains('pdm-open'))});
+if(hov){b.addEventListener('mouseenter',function(){clearTimeout(t);o=setTimeout(function(){set(true)},90)});
+ b.addEventListener('mouseleave',function(){clearTimeout(o)});
+ hdr.addEventListener('mouseleave',function(){t=setTimeout(function(){set(false)},160)});
+ hdr.addEventListener('mouseenter',function(){clearTimeout(t)});
+ hdr.querySelectorAll('nav a').forEach(function(a){a.addEventListener('mouseenter',function(){clearTimeout(o);set(false)})});}
+v.addEventListener('click',function(){set(false)});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&document.body.classList.contains('pdm-open')){set(false);b.focus()}});
+document.querySelectorAll('[data-open-products]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();e.stopPropagation();scrollTo({top:0,behavior:'smooth'});setTimeout(function(){set(true)},250)})});
+document.querySelectorAll('.pdm-panel [data-soon], .pdm-m [data-soon]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault()})});
+var here=location.pathname.replace(/\/index\.html$/,'/');document.querySelectorAll('.pdm-big').forEach(function(a){if(a.getAttribute('href')===here)a.setAttribute('aria-current','page')});
+})();
+</script>
 <!-- partial:header:end --></div>
 
     <!-- Hero -->
