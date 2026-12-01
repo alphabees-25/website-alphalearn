@@ -1193,7 +1193,7 @@ var here=location.pathname.replace(/\/index\.html$/,'/');document.querySelectorA
                       Zu den 3.000 Datenquellen im Professional Plan zählen drei Quelltypen: bis zu 1.000
                       Text-Dokumente (PDF, Word, PowerPoint, Excel, CSV, TXT, Markdown, HTML, JSON), bis zu 1.000 Web-Quellen (URLs, Sitemaps, rekursive Links)
                       und bis zu 1.000 synchronisierte Moodle- oder ILIAS-Kurse. Das Gesamtvolumen darf 2.000 MB nicht
-                      überschreiten.
+                      überschreiten. Inhalte, die du im Kurs-Creator importierst oder erstellst, zählen mit.
                     </div>
                     <div class="w-2 h-2 bg-gray-900 rotate-45 absolute -bottom-1 left-1/2 -translate-x-1/2"></div>
                   </div>
@@ -1242,7 +1242,7 @@ var here=location.pathname.replace(/\/index\.html$/,'/');document.querySelectorA
                   <div
                     class="absolute bottom-full left-1/2 -translate-x-1/2 mb-2 w-max max-w-[200px] scale-95 opacity-0 transition-all duration-200 group-hover/item:scale-100 group-hover/item:opacity-100 pointer-events-none z-50">
                     <div class="bg-gray-900 text-white text-xs font-medium rounded-lg py-2 px-3 shadow-xl">
-                      Beschreibe im Chat, welchen Kurs du brauchst: Die KI erstellt daraus einen kompletten Moodle-Kurs mit Lernzielen, Abschnitten, Aufgaben und Tests.
+                      Beschreibe im Chat, welchen Kurs du brauchst: Die KI erstellt daraus einen kompletten Moodle-Kurs mit Lernzielen, Abschnitten, Aufgaben und Tests. Importierte und erstellte Inhalte zählen zum Datenlimit von 2.000 MB.
                     </div>
                     <div class="w-2 h-2 bg-gray-900 rotate-45 absolute -bottom-1 left-1/2 -translate-x-1/2"></div>
                   </div>
@@ -1547,7 +1547,7 @@ var here=location.pathname.replace(/\/index\.html$/,'/');document.querySelectorA
                             class="bg-gray-900 text-white text-xs font-medium rounded-lg py-2 px-3 shadow-xl leading-relaxed text-left normal-case">
                             Datenquellen bilden die Wissensbasis des KI-Tutors. Das angezeigte Gesamtlimit verteilt
                             sich gleichmäßig auf drei Quelltypen: Textquellen (PDF, Word, PowerPoint, Excel, CSV, TXT, Markdown, HTML, JSON),
-                            Web-Quellen über URLs, Sitemaps oder rekursive Links sowie synchronisierte Moodle- oder ILIAS-Kurse.
+                            Web-Quellen über URLs, Sitemaps oder rekursive Links sowie synchronisierte Moodle- oder ILIAS-Kurse. Inhalte aus dem Kurs-Creator zählen zum Datenlimit.
                           </div>
                           <div class="w-2 h-2 bg-gray-900 rotate-45 absolute -left-1 top-1/2 -translate-y-1/2"></div>
                         </div>
@@ -1577,7 +1577,7 @@ var here=location.pathname.replace(/\/index\.html$/,'/');document.querySelectorA
                           <div
                             class="bg-gray-900 text-white text-xs font-medium rounded-lg py-2 px-3 shadow-xl leading-relaxed text-left">
                             3.000 Datenquellen gesamt: 1.000 Textquellen (PDF, Word, PowerPoint, Excel, CSV, TXT, Markdown, HTML, JSON), 1.000 Web-Quellen
-                            (URLs, Sitemaps, rekursive Links) und 1.000 synchronisierte Moodle- oder ILIAS-Kurse.
+                            (URLs, Sitemaps, rekursive Links) und 1.000 synchronisierte Moodle- oder ILIAS-Kurse. Dazu kommen die Inhalte aus dem Kurs-Creator, sie zählen zum Datenlimit von 2.000 MB.
                           </div>
                           <div class="w-2 h-2 bg-gray-900 rotate-45 absolute -bottom-1 left-1/2 -translate-x-1/2">
                           </div>
@@ -1599,10 +1599,10 @@ var here=location.pathname.replace(/\/index\.html$/,'/');document.querySelectorA
                           <path d="M12 17h.01"></path>
                         </svg>
                         <div
-                          class="absolute left-full top-1/2 -translate-y-1/2 ml-2 w-48 opacity-0 group-hover/tooltip:opacity-100 transition-opacity duration-200 pointer-events-none z-50">
+                          class="absolute left-full top-1/2 -translate-y-1/2 ml-2 w-64 opacity-0 group-hover/tooltip:opacity-100 transition-opacity duration-200 pointer-events-none z-50">
                           <div
                             class="bg-gray-900 text-white text-xs font-medium rounded-lg py-2 px-3 shadow-xl leading-relaxed text-left normal-case">
-                            Die Begrenzung des Datenvolumens deiner gesamten Wissensbasis.
+                            Die Begrenzung des Datenvolumens. Sie gilt nicht nur für deine Wissensbasis, sondern auch für deinen Creator Space, also alle Inhalte, die du im Kurs-Creator importierst oder erstellst.
                           </div>
                           <div class="w-2 h-2 bg-gray-900 rotate-45 absolute -left-1 top-1/2 -translate-y-1/2"></div>
                         </div>
@@ -1611,7 +1611,7 @@ var here=location.pathname.replace(/\/index\.html$/,'/');document.querySelectorA
                     <td class="text-sm text-gray-600 text-center pt-6 pr-6 pb-6 pl-6">500 MB</td>
                     <td
                       class="border-x text-sm font-normal text-gray-600 text-center bg-gray-50/10 border-gray-50/50 px-6 py-6">
-                      2.000 MB</td>
+                      2.000 MB<span class="block text-xs text-gray-400 mt-1">inkl. Kurs-Creator</span></td>
                     <td class="text-sm text-gray-600 text-center pt-6 pr-6 pb-6 pl-6">individuell</td>
                   </tr>
                   <!-- Row 6 (Branding) -->
@@ -1939,9 +1939,8 @@ var here=location.pathname.replace(/\/index\.html$/,'/');document.querySelectorA
                           class="absolute left-full top-1/2 -translate-y-1/2 ml-2 w-48 opacity-0 group-hover/tooltip:opacity-100 transition-opacity duration-200 pointer-events-none z-50">
                           <div
                             class="bg-gray-900 text-white text-xs font-medium rounded-lg py-2 px-3 shadow-xl leading-relaxed text-left normal-case">
-                            Zentrales Portal zum Erstellen und Verwalten der KI-Tutoren und Wissensbasen, sowie einsicht
-                            in
-                            Analytics, Kurs-Creator, Nutzer-Rollen, Nutzungsübersicht der KI-Tutoren uvm.
+                            Zentrales Portal zum Erstellen und Verwalten der KI-Tutoren und Wissensbasen, sowie Einsicht
+                            in Analytics, Nutzer-Rollen, Nutzungsübersicht der KI-Tutoren uvm. Den Kurs-Creator gibt es ab dem Professional Plan.
                           </div>
                           <div class="w-2 h-2 bg-gray-900 rotate-45 absolute -left-1 top-1/2 -translate-y-1/2"></div>
                         </div>
@@ -3458,7 +3457,7 @@ var here=location.pathname.replace(/\/index\.html$/,'/');document.querySelectorA
         <div class="grid grid-rows-[0fr] transition-[grid-template-rows] duration-300 ease-out faq-content">
           <div class="overflow-hidden">
             <div class="px-6 pb-6 text-sm leading-relaxed text-gray-600">
-              Datenquellen bilden die Wissensbasis deiner KI-Tutoren. Das Limit verteilt sich gleichmäßig auf drei Typen: Text-Dokumente, Web-Quellen (URLs, Sitemaps, rekursive Links) und synchronisierte Moodle- oder ILIAS-Kurse. Im Basic-Plan sind das je 100 bei insgesamt 500 MB. Unterstützte Formate für Text-Dokumente sind: PDF, Word (DOCX), PowerPoint (PPTX), Excel (XLSX, XLS, ODS), CSV, TXT, Markdown, HTML und JSON.
+              Datenquellen bilden die Wissensbasis deiner KI-Tutoren. Das Limit verteilt sich gleichmäßig auf drei Typen: Text-Dokumente, Web-Quellen (URLs, Sitemaps, rekursive Links) und synchronisierte Moodle- oder ILIAS-Kurse. Im Basic-Plan sind das je 100 bei insgesamt 500 MB. Im Professional Plan zählen auch die Inhalte, die du im Kurs-Creator importierst oder erstellst, zum Datenlimit von 2.000 MB. Unterstützte Formate für Text-Dokumente sind: PDF, Word (DOCX), PowerPoint (PPTX), Excel (XLSX, XLS, ODS), CSV, TXT, Markdown, HTML und JSON.
             </div>
           </div>
         </div>

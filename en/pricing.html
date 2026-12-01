@@ -924,7 +924,7 @@ var here=location.pathname.replace(/\/index\.html$/,'/');document.querySelectorA
                   <div
                     class="absolute bottom-full left-1/2 -translate-x-1/2 mb-2 w-max max-w-[280px] scale-95 opacity-0 transition-all duration-200 group-hover/item:scale-100 group-hover/item:opacity-100 pointer-events-none z-50">
                     <div class="bg-gray-900 text-white text-xs font-medium rounded-lg py-2 px-3 shadow-xl">
-                      The 3,000 data sources in the Professional plan cover three source types: up to 1,000 text documents (PDF, Word, PowerPoint, Excel, CSV, TXT, Markdown, HTML, JSON), up to 1,000 web sources (URLs, sitemaps, recursive links) and up to 1,000 synced Moodle or ILIAS courses. The total volume must not exceed 2,000 MB.
+                      The 3,000 data sources in the Professional plan cover three source types: up to 1,000 text documents (PDF, Word, PowerPoint, Excel, CSV, TXT, Markdown, HTML, JSON), up to 1,000 web sources (URLs, sitemaps, recursive links) and up to 1,000 synced Moodle or ILIAS courses. The total volume must not exceed 2,000 MB. Content you import or create in the Course Creator counts towards it.
                     </div>
                     <div class="w-2 h-2 bg-gray-900 rotate-45 absolute -bottom-1 left-1/2 -translate-x-1/2"></div>
                   </div>
@@ -969,7 +969,7 @@ var here=location.pathname.replace(/\/index\.html$/,'/');document.querySelectorA
                   <div
                     class="absolute bottom-full left-1/2 -translate-x-1/2 mb-2 w-max max-w-[200px] scale-95 opacity-0 transition-all duration-200 group-hover/item:scale-100 group-hover/item:opacity-100 pointer-events-none z-50">
                     <div class="bg-gray-900 text-white text-xs font-medium rounded-lg py-2 px-3 shadow-xl">
-                      Describe the course you need in the chat: the AI turns it into a complete Moodle course with learning objectives, sections, assignments and tests.
+                      Describe the course you need in the chat: the AI turns it into a complete Moodle course with learning objectives, sections, assignments and tests. Imported and created content counts towards the 2,000 MB data limit.
                     </div>
                     <div class="w-2 h-2 bg-gray-900 rotate-45 absolute -bottom-1 left-1/2 -translate-x-1/2"></div>
                   </div>
@@ -1271,7 +1271,7 @@ var here=location.pathname.replace(/\/index\.html$/,'/');document.querySelectorA
                           class="absolute left-full top-1/2 -translate-y-1/2 ml-2 w-72 opacity-0 group-hover/tooltip:opacity-100 transition-opacity duration-200 pointer-events-none z-50">
                           <div
                             class="bg-gray-900 text-white text-xs font-medium rounded-lg py-2 px-3 shadow-xl leading-relaxed text-left normal-case">
-                            Data sources form the AI tutor’s knowledge base. The total limit shown is split evenly across three source types: text sources (PDF, Word, PowerPoint, Excel, CSV, TXT, Markdown, HTML, JSON), web sources via URLs, sitemaps or recursive links, and synced Moodle or ILIAS courses.
+                            Data sources form the AI tutor’s knowledge base. The total limit shown is split evenly across three source types: text sources (PDF, Word, PowerPoint, Excel, CSV, TXT, Markdown, HTML, JSON), web sources via URLs, sitemaps or recursive links, and synced Moodle or ILIAS courses. Content from the Course Creator counts towards the data limit.
                           </div>
                           <div class="w-2 h-2 bg-gray-900 rotate-45 absolute -left-1 top-1/2 -translate-y-1/2"></div>
                         </div>
@@ -1299,7 +1299,7 @@ var here=location.pathname.replace(/\/index\.html$/,'/');document.querySelectorA
                           class="absolute bottom-full left-1/2 -translate-x-1/2 mb-2 w-64 opacity-0 group-hover/source:opacity-100 transition-opacity duration-200 pointer-events-none z-50">
                           <div
                             class="bg-gray-900 text-white text-xs font-medium rounded-lg py-2 px-3 shadow-xl leading-relaxed text-left">
-                            3,000 data sources in total: 1,000 text sources (PDF, Word, PowerPoint, Excel, CSV, TXT, Markdown, HTML, JSON), 1,000 web sources (URLs, sitemaps, recursive links) and 1,000 synced Moodle or ILIAS courses.
+                            3,000 data sources in total: 1,000 text sources (PDF, Word, PowerPoint, Excel, CSV, TXT, Markdown, HTML, JSON), 1,000 web sources (URLs, sitemaps, recursive links) and 1,000 synced Moodle or ILIAS courses. Content from the Course Creator also counts towards the 2,000 MB data limit.
                           </div>
                           <div class="w-2 h-2 bg-gray-900 rotate-45 absolute -bottom-1 left-1/2 -translate-x-1/2">
                           </div>
@@ -1321,10 +1321,10 @@ var here=location.pathname.replace(/\/index\.html$/,'/');document.querySelectorA
                           <path d="M12 17h.01"></path>
                         </svg>
                         <div
-                          class="absolute left-full top-1/2 -translate-y-1/2 ml-2 w-48 opacity-0 group-hover/tooltip:opacity-100 transition-opacity duration-200 pointer-events-none z-50">
+                          class="absolute left-full top-1/2 -translate-y-1/2 ml-2 w-64 opacity-0 group-hover/tooltip:opacity-100 transition-opacity duration-200 pointer-events-none z-50">
                           <div
                             class="bg-gray-900 text-white text-xs font-medium rounded-lg py-2 px-3 shadow-xl leading-relaxed text-left normal-case">
-                            The limit on the data volume of your entire knowledge base.
+                            The limit on your data volume. It applies not only to your knowledge base but also to your Creator Space, i.e. all content you import or create in the Course Creator.
                           </div>
                           <div class="w-2 h-2 bg-gray-900 rotate-45 absolute -left-1 top-1/2 -translate-y-1/2"></div>
                         </div>
@@ -1333,7 +1333,7 @@ var here=location.pathname.replace(/\/index\.html$/,'/');document.querySelectorA
                     <td class="text-sm text-gray-600 text-center pt-6 pr-6 pb-6 pl-6">500 MB</td>
                     <td
                       class="border-x text-sm font-normal text-gray-600 text-center bg-gray-50/10 border-gray-50/50 px-6 py-6">
-                      2,000 MB</td>
+                      2,000 MB<span class="block text-xs text-gray-400 mt-1">incl. Course Creator</span></td>
                     <td class="text-sm text-gray-600 text-center pt-6 pr-6 pb-6 pl-6">custom</td>
                   </tr>
                   <!-- Row 6 (Branding) -->
@@ -1655,7 +1655,7 @@ var here=location.pathname.replace(/\/index\.html$/,'/');document.querySelectorA
                           class="absolute left-full top-1/2 -translate-y-1/2 ml-2 w-48 opacity-0 group-hover/tooltip:opacity-100 transition-opacity duration-200 pointer-events-none z-50">
                           <div
                             class="bg-gray-900 text-white text-xs font-medium rounded-lg py-2 px-3 shadow-xl leading-relaxed text-left normal-case">
-                            Central portal for creating and managing your AI tutors and knowledge bases, with access to Analytics, the Course Creator, user roles, an AI tutor usage overview and more.
+                            Central portal for creating and managing your AI tutors and knowledge bases, with access to Analytics, user roles, an AI tutor usage overview and more. The Course Creator is included from the Professional plan.
                           </div>
                           <div class="w-2 h-2 bg-gray-900 rotate-45 absolute -left-1 top-1/2 -translate-y-1/2"></div>
                         </div>
@@ -3145,7 +3145,7 @@ var here=location.pathname.replace(/\/index\.html$/,'/');document.querySelectorA
         <div class="grid grid-rows-[0fr] transition-[grid-template-rows] duration-300 ease-out faq-content">
           <div class="overflow-hidden">
             <div class="px-6 pb-6 text-sm leading-relaxed text-gray-600">
-              Data sources form the knowledge base of your AI tutors. The limit is split evenly across three types: text documents, web sources (URLs, sitemaps, recursive links) and synced Moodle or ILIAS courses. In the Basic plan, that is 100 of each, with 500 MB in total. Supported formats for text documents: PDF, Word (DOCX), PowerPoint (PPTX), Excel (XLSX, XLS, ODS), CSV, TXT, Markdown, HTML and JSON.
+              Data sources form the knowledge base of your AI tutors. The limit is split evenly across three types: text documents, web sources (URLs, sitemaps, recursive links) and synced Moodle or ILIAS courses. In the Basic plan, that is 100 of each, with 500 MB in total. In the Professional plan, content you import or create in the Course Creator also counts towards the 2,000 MB data limit. Supported formats for text documents: PDF, Word (DOCX), PowerPoint (PPTX), Excel (XLSX, XLS, ODS), CSV, TXT, Markdown, HTML and JSON.
             </div>
           </div>
         </div>

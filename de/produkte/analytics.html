@@ -1111,6 +1111,83 @@
 }
 
 </style>
+<style id="kv-style">
+  /* Abschnitt „Funktionen ansehen“ mit CI-Hintergrund und Video-Modal */
+  .kv { position: relative; isolation: isolate; overflow: hidden; padding: 11rem 1.25rem 8rem; text-align: center; }
+  @media (min-width: 900px) { .kv { padding: 15rem 2rem 11rem; } }
+  .kv-media { position: absolute; inset: 0; z-index: -1; overflow: hidden; filter: saturate(.85) brightness(1.08);
+    background:
+      radial-gradient(38% 60% at 18% 72%, #3B82F6 0%, rgba(59,130,246,0) 72%),
+      radial-gradient(40% 55% at 38% 48%, #B47FFF 0%, rgba(180,127,255,0) 72%),
+      radial-gradient(34% 50% at 62% 78%, #FFAF85 0%, rgba(255,175,133,0) 72%),
+      radial-gradient(36% 50% at 88% 18%, #FF8093 0%, rgba(255,128,147,0) 72%),
+      radial-gradient(42% 55% at 26% 6%, #FF7EAF 0%, rgba(255,126,175,0) 72%),
+      radial-gradient(30% 45% at 100% 100%, #ffffff 0%, rgba(255,255,255,0) 70%),
+      linear-gradient(135deg, #FF7EAF 0%, #FF8093 45%, #FFAF85 85%, #FFE4D6 100%); }
+  .kv-video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transform: scale(1.04); mix-blend-mode: overlay; opacity: .5; filter: grayscale(1) contrast(1.3); }
+  .kv-fade { position: absolute; inset: 0; background: linear-gradient(180deg, #fff 0%, rgba(255,255,255,.92) 14%, rgba(255,255,255,.62) 34%, rgba(255,255,255,.42) 60%, rgba(255,255,255,.34) 100%); }
+  .kv-h { margin: 0 auto; max-width: 18ch; font-family: 'Geist', sans-serif; font-weight: 400; font-size: clamp(2.3rem, 5.2vw, 4.4rem); line-height: 1.05; letter-spacing: -.035em; color: #0a0a0f; text-wrap: balance; }
+  .kv-play { display: inline-grid; place-items: center; width: 6.5rem; height: 6.5rem; margin-top: 2.5rem; border: 0; border-radius: 9999px; background: #0a0a0f; color: #fff; cursor: pointer; box-shadow: 0 20px 40px -18px rgba(10,10,15,.55); transition: transform .25s cubic-bezier(.2,.8,.2,1), box-shadow .25s; }
+  .kv-play svg { width: 2.2rem; height: 2.2rem; margin-left: .3rem; }
+  .kv-play:hover { transform: scale(1.06); box-shadow: 0 26px 50px -18px rgba(10,10,15,.6); }
+  .kv-play:active { transform: scale(.97); }
+  .kv-play:focus-visible { outline: 3px solid #fff; outline-offset: 4px; }
+  @media (min-width: 900px) { .kv-play { width: 7.5rem; height: 7.5rem; } .kv-play svg { width: 2.6rem; height: 2.6rem; } }
+  .kv-hint { margin: 1.5rem auto 0; max-width: 30rem; font-family: 'Geist', sans-serif; font-size: .78rem; line-height: 1.45; color: rgba(10,10,15,.7); }
+  .kv-hint a { color: inherit; text-decoration: underline; }
+  .kv-pause { position: absolute; right: 16px; bottom: 16px; z-index: 2; width: 2rem; height: 2rem; display: inline-flex; align-items: center; justify-content: center; border-radius: 9999px; color: #fff; background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.35); cursor: pointer; }
+  .kv-pause:hover { background: rgba(255,255,255,.25); }
+  .kv-pause .i-play { display: none; } .kv-pause[aria-pressed="true"] .i-play { display: block; } .kv-pause[aria-pressed="true"] .i-pause { display: none; }
+  .kv-modal { position: fixed; inset: 0; z-index: 100; display: grid; place-items: center; padding: 1rem; }
+  .kv-modal[hidden] { display: none; }
+  .kv-backdrop { position: absolute; inset: 0; background: rgba(5,5,10,.82); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); animation: kvFade .25s ease both; }
+  .kv-box { position: relative; width: min(100%, 72rem); aspect-ratio: 16 / 9; border-radius: 1.25rem; overflow: hidden; background: #000; box-shadow: 0 40px 80px -30px rgba(0,0,0,.7); animation: kvIn .3s cubic-bezier(.2,.8,.2,1) both; }
+  .kv-box iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+  .kv-close { position: absolute; top: -3rem; right: 0; width: 2.5rem; height: 2.5rem; border: 0; border-radius: 9999px; background: rgba(255,255,255,.14); color: #fff; font-size: 1.4rem; line-height: 1; cursor: pointer; }
+  .kv-close:hover { background: rgba(255,255,255,.28); }
+  @media (max-height: 560px) { .kv-close { top: .5rem; right: .5rem; z-index: 2; } }
+  @keyframes kvFade { from { opacity: 0; } to { opacity: 1; } }
+  @keyframes kvIn { from { opacity: 0; transform: scale(.96); } to { opacity: 1; transform: none; } }
+  @media (prefers-reduced-motion: reduce) { .kv-backdrop, .kv-box { animation: none; } .kv-play { transition: none; } }
+</style>
+<style id="mini-style">
+  /* Hero-Kachel: minimalistische Animation in Schwarz und Grau */
+  .mini { place-items: center; padding: 2rem; }
+  .mini-card { position: relative; width: min(100%, 24rem); padding: 1.4rem 1.4rem 1.5rem; border-radius: 1.25rem; background: rgba(255,255,255,.74); border: 1px solid rgba(10,10,15,.07); box-shadow: 0 30px 60px -34px rgba(46,27,107,.45); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); font-family: 'Geist', sans-serif; }
+  .mini-h { display: flex; align-items: center; justify-content: space-between; font-size: .8rem; font-weight: 500; color: #0a0a0f; }
+  .mini-h i { width: 2.2rem; height: .45rem; border-radius: 999px; background: #e4e4e7; }
+  .mini * { transition: none; }
+  /* Analytics: Balken */
+  .an-chart { display: flex; align-items: flex-end; gap: .7rem; height: 11rem; margin-top: 1.2rem; padding-bottom: .6rem; border-bottom: 1px solid #e4e4e7; }
+  .an-chart b { flex: 1; height: var(--h); border-radius: .45rem .45rem .2rem .2rem; background: #d4d4d8; transform: scaleY(0); transform-origin: bottom; }
+  .an-axis { display: flex; gap: .7rem; margin-top: .55rem; } .an-axis i { flex: 1; height: .35rem; border-radius: 999px; background: #ececef; }
+  .mini.on .an-chart b { transform: none; transition: transform .9s cubic-bezier(.2,.8,.2,1), background-color .4s ease; }
+  .mini.on .an-chart b:nth-child(1) { transition-delay: .2s; } .mini.on .an-chart b:nth-child(2) { transition-delay: .35s; } .mini.on .an-chart b:nth-child(3) { transition-delay: .5s, 2.1s; }
+  .mini.on .an-chart b:nth-child(4) { transition-delay: .65s; } .mini.on .an-chart b:nth-child(5) { transition-delay: .8s; }
+  .mini.on .an-chart b.hot { background: #0a0a0f; }
+  /* Creator: Dokument wird zu Kurs */
+  .cr-flow { display: grid; grid-template-columns: 4.2rem 1fr; gap: 1.1rem; align-items: start; margin-top: 1.2rem; }
+  .cr-doc { position: relative; height: 5.4rem; border-radius: .5rem; background: #fff; border: 1px solid #e4e4e7; padding: .7rem .55rem; display: grid; gap: .35rem; align-content: start; }
+  .cr-doc i { height: .3rem; border-radius: 999px; background: #d4d4d8; } .cr-doc i:nth-child(2) { width: 80%; } .cr-doc i:nth-child(4) { width: 60%; }
+  .cr-doc::after { content: ''; position: absolute; left: 0; right: 0; top: 0; height: 2px; background: #0a0a0f; opacity: 0; }
+  .mini.on .cr-doc::after { animation: crScan 1.4s ease-in-out .2s 1 both; }
+  @keyframes crScan { 0% { top: 0; opacity: 1; } 90% { opacity: 1; } 100% { top: 100%; opacity: 0; } }
+  .cr-rows { display: grid; gap: .55rem; }
+  .cr-row { display: flex; align-items: center; gap: .6rem; opacity: 0; transform: translateX(-6px); }
+  .cr-row span { width: 1.4rem; height: 1.4rem; border-radius: .4rem; background: #0a0a0f; flex: none; }
+  .cr-row i { height: .45rem; border-radius: 999px; background: #d4d4d8; width: var(--w); }
+  .mini.on .cr-row { opacity: 1; transform: none; transition: opacity .4s ease, transform .4s ease; }
+  .mini.on .cr-row:nth-child(1) { transition-delay: 1.5s; } .mini.on .cr-row:nth-child(2) { transition-delay: 1.85s; } .mini.on .cr-row:nth-child(3) { transition-delay: 2.2s; } .mini.on .cr-row:nth-child(4) { transition-delay: 2.55s; }
+  .cr-bar { margin-top: 1.2rem; height: .4rem; border-radius: 999px; background: #ececef; overflow: hidden; }
+  .cr-bar i { display: block; height: 100%; width: 0; background: #0a0a0f; border-radius: inherit; }
+  .mini.on .cr-bar i { width: 100%; transition: width 1.6s cubic-bezier(.4,0,.2,1) 1.4s; }
+  /* Meldung */
+  .mini-toast { position: absolute; left: 50%; bottom: -1.3rem; display: flex; align-items: center; gap: .65rem; width: max-content; max-width: 92%; padding: .7rem 1rem; border-radius: .95rem; background: #0a0a0f; color: #fff; box-shadow: 0 18px 36px -16px rgba(10,10,15,.6); opacity: 0; transform: translate(-50%, 10px) scale(.97); }
+  .mini-toast b { display: block; font-size: .82rem; font-weight: 500; } .mini-toast small { display: block; font-size: .72rem; color: #a1a1aa; margin-top: .1rem; }
+  .mini-toast .dot { width: .55rem; height: .55rem; border-radius: 50%; background: #fff; flex: none; box-shadow: 0 0 0 4px rgba(255,255,255,.18); }
+  .mini.on .mini-toast { opacity: 1; transform: translate(-50%, 0); transition: opacity .45s ease var(--td), transform .55s cubic-bezier(.2,.8,.2,1) var(--td); }
+  @media (max-width: 560px) { .mini { padding: 1.5rem 1rem 2.5rem; } .an-chart { height: 8.5rem; } }
+</style>
   <style id="produkte-site">
   /* Video erst nach Klick (youtube-nocookie) */
   .yt-facade { cursor: pointer; }
@@ -1285,25 +1362,39 @@ var here=location.pathname.replace(/\/index\.html$/,'/');document.querySelectorA
 <!-- partial:header:end --></div>
 <main>
   <section class="hero">
-    <div class="wrap hero-grid solo">
+    <div class="wrap hero-grid">
       <div>
         <p class="crumb">Produkte / Analytics</p>
         <h1>Sehen, wenn Lernende <span class="grad">Hilfe benötigen</span></h1>
         <p class="sub">Analytics wertet die Gespräche mit deinen KI-Tutoren aus: welche Fragen Lernende stellen, wo Verständnisprobleme auftreten und welche Inhalte besonders oft Unterstützung brauchen. Der Analytics-Assistent fasst das Wichtigste zusammen und schlägt nächste Schritte vor.</p>      </div>
 
-    </div>
-  </section>
-
-  <section class="video">
-    <div class="wrap">
-      <div class="frame yt-facade" data-yt="15zI1hs4gXU" data-title="So liest du die Gespräche deiner Lernenden mit Analytics">
-        <span class="yt-poster-grad" aria-hidden="true"></span>
-        <button type="button" class="yt-btn" aria-label="Video ansehen: So liest du die Gespräche deiner Lernenden mit Analytics"><span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#fff"><path d="M6 4l14 8-14 8z"/></svg></span></button>
-        <div class="cap"><strong>So liest du die Gespräche deiner Lernenden mit Analytics</strong><span>Video ansehen</span></div>
-        <p class="yt-hint">Beim Abspielen lädt das Video von YouTube (youtube-nocookie.com) und YouTube erhält Daten wie deine IP-Adresse. <a href="/de/privacy.html">Datenschutz</a></p>
+          <div class="viz" aria-label="Visualisierung: Balken zeigen Fragen je Thema, ein Thema sticht heraus und Analytics meldet ein Verständnisproblem">
+        <div class="stage mini" id="mini-hero">
+          <div class="mini-card">
+            <div class="mini-h">Fragen je Thema<i></i></div>
+            <div class="an-chart"><b style="--h:38%"></b><b style="--h:56%"></b><b class="hot" style="--h:94%"></b><b style="--h:46%"></b><b style="--h:30%"></b></div><div class="an-axis"><i></i><i></i><i></i><i></i><i></i></div>
+            <div class="mini-toast" style="--td:2.6s"><span class="dot"></span><div><b>Verständnisproblem erkannt</b><small>Kapitel 3 · Deckungsbeitrag</small></div></div>
+          </div>
+        </div>
       </div>
     </div>
   </section>
+
+  <section class="kv" aria-labelledby="kv-h">
+    <div class="kv-media" aria-hidden="true">
+      <video class="kv-video" muted loop playsinline preload="none" poster="/assets/video/Alphalearn_Hero_Background_Video_Poster.jpg"><source src="/assets/video/Alphalearn_Hero_Background_Video.mp4" type="video/mp4"></video>
+      <div class="kv-fade"></div>
+    </div>
+    <h2 class="kv-h" id="kv-h">Analytics Funktionen ansehen</h2>
+    <button type="button" class="kv-play" data-yt="15zI1hs4gXU" aria-haspopup="dialog" aria-label="Video zu den Funktionen von Learning-Analytics abspielen"><svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M7 4.2v15.6a1 1 0 0 0 1.52.85l12.4-7.8a1 1 0 0 0 0-1.7L8.52 3.35A1 1 0 0 0 7 4.2z"/></svg></button>
+    <p class="kv-hint">Beim Abspielen lädt das Video von YouTube (youtube-nocookie.com) und YouTube erhält Daten wie deine IP-Adresse. <a href="/de/privacy.html">Datenschutz</a></p>
+    <button type="button" class="kv-pause" aria-pressed="false" aria-label="Hintergrundvideo anhalten" data-resume="Hintergrundvideo abspielen" data-pause="Hintergrundvideo anhalten"><svg class="i-pause" width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg><svg class="i-play" width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg></button>
+  </section>
+  <div class="kv-modal" id="kv-modal" role="dialog" aria-modal="true" aria-label="Analytics Funktionen ansehen" hidden>
+    <div class="kv-backdrop" data-kv-close></div>
+    <div class="kv-box"><button type="button" class="kv-close" data-kv-close aria-label="Video schließen">&times;</button></div>
+  </div>
+  
 
 
   <section class="features" id="funktionen">
@@ -3662,6 +3753,27 @@ window.STEP = (function(){
 </style>
 <!-- partial:footer:end --></div>
 <script>
-(function(){document.querySelectorAll('.yt-facade').forEach(function(f){f.addEventListener('click',function(e){if(e.target.closest('a'))return;var id=f.getAttribute('data-yt');var i=document.createElement('iframe');i.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0&playsinline=1';i.title=f.getAttribute('data-title')||'YouTube video player';i.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';i.referrerPolicy='strict-origin-when-cross-origin';i.allowFullscreen=true;f.innerHTML='';f.classList.remove('yt-facade');f.classList.add('frame-yt');f.appendChild(i);});});})();
+/* Abschnitt „Funktionen ansehen“: Hintergrundvideo (wie Startseite) und YouTube-Modal */
+(function(){
+  var sec=document.querySelector('.kv'); if(!sec) return;
+  var v=sec.querySelector('.kv-video'), pb=sec.querySelector('.kv-pause'), play=sec.querySelector('.kv-play');
+  var modal=document.getElementById('kv-modal'), box=modal.querySelector('.kv-box'), last=null;
+  function setPaused(p){ if(p) v.pause(); else v.play().catch(function(){}); pb.setAttribute('aria-pressed',p?'true':'false'); pb.setAttribute('aria-label',p?pb.dataset.resume:pb.dataset.pause); }
+  pb.addEventListener('click',function(){ setPaused(!v.paused); });
+  var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches, save=navigator.connection&&navigator.connection.saveData;
+  if(reduce||save){ pb.hidden=true; }
+  else if('IntersectionObserver' in window){ var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ v.preload='auto'; if(pb.getAttribute('aria-pressed')!=='true') v.play().catch(function(){}); } else v.pause(); }); },{rootMargin:'200px'}); io.observe(sec); }
+  function open(){ last=document.activeElement; var f=document.createElement('iframe'); f.src='https://www.youtube-nocookie.com/embed/'+play.dataset.yt+'?autoplay=1&rel=0&playsinline=1'; f.title=modal.getAttribute('aria-label'); f.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share'; f.referrerPolicy='strict-origin-when-cross-origin'; f.allowFullscreen=true; box.appendChild(f); modal.hidden=false; document.documentElement.style.overflow='hidden'; v.pause(); modal.querySelector('.kv-close').focus(); }
+  function close(){ var f=box.querySelector('iframe'); if(f) f.remove(); modal.hidden=true; document.documentElement.style.overflow=''; if(!reduce&&!save&&pb.getAttribute('aria-pressed')!=='true') v.play().catch(function(){}); if(last) last.focus(); }
+  play.addEventListener('click',open);
+  modal.querySelectorAll('[data-kv-close]').forEach(function(el){ el.addEventListener('click',close); });
+  document.addEventListener('keydown',function(e){ if(!modal.hidden&&e.key==='Escape') close(); if(!modal.hidden&&e.key==='Tab'){ e.preventDefault(); modal.querySelector('.kv-close').focus(); } });
+})();
+</script><script>
+/* Hero-Kachel: Animation in Schleife, bei reduzierter Bewegung nur der Endzustand */
+(function(){var el=document.getElementById('mini-hero');if(!el)return;
+if(matchMedia('(prefers-reduced-motion: reduce)').matches){el.classList.add('on');return;}
+function run(){el.classList.remove('on');void el.offsetWidth;requestAnimationFrame(function(){el.classList.add('on');});}
+run();setInterval(function(){if(!document.hidden)run();},8000);})();
 </script>
 </body></html>
