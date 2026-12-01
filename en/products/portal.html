@@ -1019,6 +1019,8 @@
   .frame-yt iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
   .frame-yt::after { display: none; }
   body { overflow-x: hidden; }
+  /* Schwarze Kachel: mehr Luft außen und innen (Marcel, 01.12.) */
+  .tile { margin-top: 6rem; margin-bottom: 4.5rem; padding: clamp(3rem, 7vw, 5.5rem) clamp(2rem, 6vw, 5rem); min-height: 18rem; gap: 2rem 3rem; }
   </style>
 </head>
 <body class="min-h-screen antialiased text-gray-900 bg-white overflow-x-hidden">
@@ -1207,7 +1209,7 @@ var here=location.pathname.replace(/\/index\.html$/,'/');document.querySelectorA
     </div>
     <h2 class="kv-h" id="kv-h">See what the Portal can do</h2>
     <button type="button" class="kv-play" data-yt="pPuCv_Bn2s0" aria-haspopup="dialog" aria-label="Play the video about the Alphalearn Portal’s features"><svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M7 4.2v15.6a1 1 0 0 0 1.52.85l12.4-7.8a1 1 0 0 0 0-1.7L8.52 3.35A1 1 0 0 0 7 4.2z"/></svg></button>
-    <p class="kv-hint">When you play it, the video loads from YouTube (youtube-nocookie.com) and YouTube receives data such as your IP address. <a href="/en/privacy.html">Privacy</a></p>
+    <p class="kv-hint">Playing the video sends data to YouTube. <a href="/en/privacy.html">Privacy</a></p>
     <button type="button" class="kv-pause" aria-pressed="false" aria-label="Pause background video" data-resume="Play background video" data-pause="Pause background video"><svg class="i-pause" width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg><svg class="i-play" width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg></button>
   </section>
   <div class="kv-modal" id="kv-modal" role="dialog" aria-modal="true" aria-label="See what the Portal can do" hidden>
