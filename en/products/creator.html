@@ -25,7 +25,7 @@
   <link rel="stylesheet" href="/assets/css/fonts.css">
   <script src="/assets/js/layout.js?v=static-v5" defer></script>
   <link rel="stylesheet" href="/assets/css/design-2026.css">
-  <link rel="stylesheet" href="/assets/css/tailwind.css?v=7262423db9">
+  <link rel="stylesheet" href="/assets/css/tailwind.css?v=928e845501">
 <style>
   .frame-yt iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
   .frame-yt::after { display: none; }
@@ -1061,6 +1061,376 @@
 }
 
 </style>
+<style id="rise-css">
+  /* Articulate Rise: Import-Animation */
+  .rz { position: relative; isolation: isolate; aspect-ratio: 16 / 9; max-width: 100%; border: 1.5px solid var(--ink); border-radius: 1.5rem; background: var(--mist); overflow: hidden; font-family: 'Geist', sans-serif; user-select: none;
+    --gen-line: #a3a3ad; --gen-strong: #6c6c78; --gen-ink: rgba(13,13,20,.28); --gen-surface: #ffffff; --gen-text: #0a0a0f; --gen-muted: #8b8b95; --gen-dot: 2.1px; --gen-font: ui-monospace, SFMono-Regular, Menlo, monospace; }
+  @media (max-width: 700px) { .rz { aspect-ratio: auto; min-height: 30rem; } }
+  .rz-logo { position: absolute; z-index: 5; left: 7%; top: 50%; width: 7.2rem; margin-top: -4.2rem; display: grid; justify-items: center; gap: .45rem; transform-origin: 50% 50%; will-change: transform; }
+  .rz-tile { width: 5.2rem; height: 5.2rem; border-radius: 1.2rem; background: #fff; display: grid; place-items: center; box-shadow: 0 10px 24px -12px rgba(10,10,15,.35); border: 1px solid #e4e4e7; }
+  .rz-tile span { font-weight: 700; font-size: 1.05rem; letter-spacing: -.02em; color: #0a0a0f; }
+  .rz-tile i { display: block; width: 2.2rem; height: .32rem; margin-top: .3rem; border-radius: 999px; background: linear-gradient(90deg, #3B82F6, #8e84ff); }
+  .ft-panel .rz-img, .rz-img { width: 5.4rem; height: 5.4rem; aspect-ratio: auto; border: 0; background: transparent; border-radius: 1.2rem; object-fit: contain; filter: drop-shadow(0 10px 14px rgba(10,10,15,.18)); }
+  .rz-logo b { font-size: .78rem; font-weight: 600; color: #0a0a0f; white-space: nowrap; } .rz-logo small { margin-top: -.35rem; font-size: .66rem; color: #6b7280; }
+  .rz-card { position: absolute; right: 4%; top: 7%; bottom: 7%; width: 60%; display: flex; flex-direction: column; border-radius: 1rem; background: #fff; border: 1px solid #e4e4e7; box-shadow: 0 24px 50px -32px rgba(46,27,107,.5); overflow: hidden; transform-origin: 50% 60%; }
+  .rz-card.wob { animation: rzWob .55s cubic-bezier(.3,.7,.3,1); }
+  @keyframes rzWob { 0% { transform: none; } 25% { transform: translateY(3px) rotate(-.6deg); } 50% { transform: translateY(-2px) rotate(.45deg); } 75% { transform: translateY(1px) rotate(-.2deg); } 100% { transform: none; } }
+  .rz-head { padding: .55rem .85rem; font-weight: 600; font-size: .85rem; color: #0a0a0f; border-bottom: 1px solid #eef0f4; }
+  .rz-body { position: relative; flex: 1; min-height: 0; }
+  .rz-drop { position: absolute; inset: .8rem; border: 2px dashed #b9bdcc; border-radius: .8rem; display: grid; place-content: center; justify-items: center; gap: .4rem; color: #6b7280; font-size: .75rem; transition: border-color .2s, background-color .2s, opacity .3s; }
+  .rz-drop.hot { border-color: #8e84ff; background: rgba(142,132,255,.06); }
+  .rz-drop svg { width: 1.8rem; height: 1.8rem; }
+  .rz-shadow { position: absolute; z-index: 1; width: 5rem; height: 1.1rem; margin: -.55rem 0 0 -2.5rem; border-radius: 50%; background: rgba(10,10,15,1); opacity: 0; pointer-events: none; will-change: transform, filter, opacity; }
+  .rz-course { position: absolute; inset: 0; display: grid; grid-template-columns: 27% 1fr; opacity: 0; font-size: .6rem; }
+  .rz-side { background: #fafafa; border-right: 1px solid #eef0f4; }
+  .rz-sh { background: #4ea8f5; color: #0a0a0f; padding: .5rem .55rem .45rem; }
+  .rz-sh b { display: block; font-size: .72rem; font-weight: 700; line-height: 1.15; } .rz-sh small { display: block; margin-top: .45rem; padding-top: .25rem; border-top: 2px solid rgba(10,10,15,.25); font-size: .45rem; font-weight: 700; letter-spacing: .04em; }
+  .rz-ls { display: grid; } .rz-ls span { display: flex; align-items: center; gap: .3rem; padding: .4rem .55rem; border-bottom: 1px solid #f0f0f2; font-weight: 600; font-size: .52rem; } .rz-ls span::before { content: ''; width: .45rem; height: .3rem; border-top: 1px solid #555; border-bottom: 1px solid #555; }
+  .rz-ls span:first-child { background: #f0f0f2; }
+  .rz-main { position: relative; overflow: hidden; background: #fff; }
+  .rz-banner { position: relative; height: 38%; padding: .7rem 0 0 12%; color: #fff; background: radial-gradient(60% 80% at 80% 60%, #f3c7a6 0%, rgba(243,199,166,0) 60%), radial-gradient(40% 50% at 65% 85%, #e98d8d 0%, rgba(233,141,141,0) 70%), linear-gradient(180deg, #3e4a5e 0%, #5a6b7c 45%, #8a9aa0 75%, #c9b9a2 100%); }
+  .rz-banner::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(10,10,15,.45), rgba(10,10,15,0) 70%); }
+  .rz-banner > * { position: relative; z-index: 1; } .rz-banner i { display: block; width: 1.4rem; height: 2px; background: #fff; margin-bottom: .45rem; }
+  .rz .rz-banner p { margin: 0; max-width: 72%; font-weight: 700; font-size: .78rem; line-height: 1.35; color: #fff; text-shadow: 0 1px 3px rgba(0,0,0,.35); }
+  .rz-blocks { position: relative; padding: .55rem 12% 0; display: grid; gap: .55rem; }
+  .rz-blk { position: relative; will-change: transform; background: #fff; transition: box-shadow .25s; }
+  .rz-blk.lift { box-shadow: 0 16px 30px -14px rgba(10,10,15,.45); z-index: 3; }
+  .rz-h { font-weight: 700; font-size: .78rem; color: #0a0a0f; display: inline; }
+  .rz-h.sel { background: #b4d5fe; } .rz-caret { display: inline-block; width: 1px; height: .8rem; margin-left: 1px; vertical-align: -.1rem; background: #0a0a0f; animation: rzBlink 1s steps(1) infinite; }
+  @keyframes rzBlink { 50% { opacity: 0; } }
+  .rz .rz-p { margin: .25rem 0 0; max-width: none; color: #3f3f46; line-height: 1.45; font-family: Georgia, serif; font-size: .58rem; }
+  .rz-box { margin: 0 -6%; padding: .55rem 8% .6rem; background: #f4f4f6; text-align: center; }
+  .rz-box > div { background: #fff; padding: .5rem .6rem .55rem; box-shadow: 0 4px 12px -6px rgba(0,0,0,.25); }
+  .rz-box b { display: block; font-size: .68rem; color: #0a0a0f; } .rz .rz-box p { margin: .2rem auto .35rem; max-width: none; font-family: Georgia, serif; font-size: .52rem; color: #3f3f46; line-height: 1.4; }
+  .rz-btn { display: inline-block; padding: .2rem .9rem; border-radius: 999px; background: #4ea8f5; color: #fff; font-size: .45rem; font-weight: 700; letter-spacing: .05em; }
+  .rz-px { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 2; }
+  .rz-cur { position: absolute; left: 0; top: 0; z-index: 9; opacity: 0; pointer-events: none; filter: drop-shadow(0 2px 3px rgba(0,0,0,.25)); will-change: transform; }
+  .rz-cur svg { transition: transform .15s; transform-origin: 20% 15%; } .rz-cur.press svg { transform: scale(.85); }
+  @media (max-width: 700px) {
+    .rz-logo { left: 50%; top: 4%; margin: 0 0 0 -3.6rem; transform-origin: 50% 50%; }
+    .rz-card { left: 4%; right: 4%; width: auto; top: 34%; bottom: 4%; }
+  }
+
+  /* Text-Dokumente: Auswahl und Upload */
+  .dz { position: relative; isolation: isolate; aspect-ratio: 16 / 9; max-width: 100%; border: 1.5px solid var(--ink); border-radius: 1.5rem; background: var(--mist); overflow: hidden; font-family: 'Geist', sans-serif; user-select: none; }
+  @media (max-width: 700px) { .dz { aspect-ratio: auto; min-height: 30rem; } }
+  .dz-card { position: absolute; left: 6%; right: 6%; top: 7%; height: 70%; border-radius: 1rem 1rem 0 0; background: #fff; border: 1px solid #e4e4e7; border-bottom: 0;
+    -webkit-mask-image: linear-gradient(180deg, #000 0%, #000 48%, rgba(0,0,0,0) 100%); mask-image: linear-gradient(180deg, #000 0%, #000 48%, rgba(0,0,0,0) 100%); }
+  .dz-head { position: absolute; left: 1rem; top: .7rem; font-weight: 600; font-size: .9rem; color: #0a0a0f; }
+  .dz-drop { position: absolute; left: 1rem; right: 1rem; top: 2.6rem; bottom: 1rem; border: 2px dashed #b9bdcc; border-radius: .85rem; display: grid; align-content: start; justify-items: center; padding-top: 2.2rem; gap: .35rem; color: #6b7280; font-size: .78rem; transition: border-color .2s, background-color .2s; }
+  .dz-drop svg { width: 1.8rem; height: 1.8rem; }
+  .dz-drop.hot { border-color: #8e84ff; background: rgba(142,132,255,.07); }
+  .dz-drop.pulse { animation: dzPulse .5s ease; } @keyframes dzPulse { 50% { background: rgba(142,132,255,.16); } }
+  .dz-icons { position: absolute; left: 0; right: 0; top: 60%; display: flex; justify-content: center; gap: clamp(.8rem, 3.5vw, 2.4rem); z-index: 3; }
+  .dz-ic { display: grid; justify-items: center; gap: .35rem; will-change: transform, opacity; }
+  .ft-panel .dz-ic img, .dz-ic img { width: clamp(2.8rem, 6vw, 4.4rem); height: auto; aspect-ratio: auto; display: block; border: 0; background: transparent; object-fit: contain; border-radius: .9rem; transition: box-shadow .2s, background-color .2s; }
+  .dz-ic span { font-size: .74rem; color: #0a0a0f; }
+  .ft-panel .dz-ic.sel img, .dz-ic.sel img { background: rgba(59,130,246,.14); box-shadow: 0 0 0 2px rgba(59,130,246,.55); }
+  .dz-mq { position: absolute; z-index: 4; border: 1.5px solid #3B82F6; background: rgba(59,130,246,.1); border-radius: .25rem; opacity: 0; pointer-events: none; }
+  .dz-n { position: absolute; z-index: 6; min-width: 1.3rem; height: 1.3rem; padding: 0 .35rem; border-radius: 999px; background: #3B82F6; color: #fff; font-size: .68rem; font-weight: 700; display: grid; place-items: center; opacity: 0; pointer-events: none; }
+  .dz-modal { position: absolute; inset: 0; z-index: 7; display: grid; place-items: center; background: rgba(10,10,15,.28); opacity: 0; pointer-events: none; transition: opacity .3s; }
+  .dz-modal.on { opacity: 1; }
+  .dz-box { width: min(88%, 27rem); padding: 1.1rem 1.1rem 1.2rem; border-radius: 1rem; background: #fff; box-shadow: 0 30px 60px -26px rgba(10,10,15,.55); transform: translateY(10px) scale(.97); transition: transform .35s cubic-bezier(.2,.8,.2,1); }
+  .dz-modal.on .dz-box { transform: none; }
+  .dz-box b { display: block; font-size: .92rem; font-weight: 600; color: #0a0a0f; } .dz-box small { display: block; margin-top: .15rem; font-size: .72rem; color: #6b7280; }
+  .dz-opts { display: grid; grid-template-columns: repeat(3, 1fr); gap: .55rem; margin-top: .85rem; }
+  .dz-opt { padding: .7rem .6rem; border-radius: .75rem; box-shadow: inset 0 0 0 1.5px #e4e4e7; text-align: center; transition: box-shadow .2s, background-color .2s, transform .15s; }
+  .dz-opt i { display: block; width: 1.6rem; height: 1.6rem; margin: 0 auto .4rem; border-radius: .5rem; background: linear-gradient(135deg, #3B82F6, #B47FFF); }
+  .dz-opt:nth-child(2) i { background: linear-gradient(135deg, #B47FFF, #FF7EAF); } .dz-opt:nth-child(3) i { background: linear-gradient(135deg, #FF7EAF, #FFAF85); }
+  .dz-opt strong { display: block; font-size: .78rem; font-weight: 600; color: #0a0a0f; } .dz-opt em { display: block; margin-top: .15rem; font-style: normal; font-size: .62rem; color: #6b7280; line-height: 1.3; }
+  .dz-opt.sel { box-shadow: inset 0 0 0 2px #3B82F6; background: #f3f7ff; } .dz-opt.press { transform: scale(.96); }
+  .dz-cur { position: absolute; left: 0; top: 0; z-index: 9; opacity: 0; pointer-events: none; filter: drop-shadow(0 2px 3px rgba(0,0,0,.25)); will-change: transform; }
+  .dz-cur svg { transition: transform .15s; transform-origin: 20% 15%; } .dz-cur.press svg { transform: scale(.85); }
+  @media (max-width: 700px) { .dz-icons { top: 64%; flex-wrap: wrap; padding: 0 1rem; } .dz-opts { grid-template-columns: 1fr; } }
+
+  /* Articulate Rise: Import-Animation */
+  .ag { position: relative; isolation: isolate; aspect-ratio: 16 / 9; max-width: 100%; border: 1.5px solid var(--ink); border-radius: 1.5rem; background: var(--mist); overflow: hidden; font-family: 'Geist', sans-serif; user-select: none;
+    --gen-line: #a3a3ad; --gen-strong: #6c6c78; --gen-ink: rgba(13,13,20,.28); --gen-surface: #ffffff; --gen-text: #0a0a0f; --gen-muted: #8b8b95; --gen-dot: 2.1px; --gen-font: ui-monospace, SFMono-Regular, Menlo, monospace; }
+  @media (max-width: 700px) { .ag { aspect-ratio: auto; min-height: 30rem; } }
+  .ag-logo { position: absolute; z-index: 5; left: 7%; top: 50%; width: 7.2rem; margin-top: -4.2rem; display: grid; justify-items: center; gap: .45rem; transform-origin: 50% 50%; will-change: transform; }
+  .ag-tile { width: 5.2rem; height: 5.2rem; border-radius: 1.2rem; background: #fff; display: grid; place-items: center; box-shadow: 0 10px 24px -12px rgba(10,10,15,.35); border: 1px solid #e4e4e7; }
+  .ag-tile span { font-weight: 700; font-size: 1.05rem; letter-spacing: -.02em; color: #0a0a0f; }
+  .ag-tile i { display: block; width: 2.2rem; height: .32rem; margin-top: .3rem; border-radius: 999px; background: linear-gradient(90deg, #3B82F6, #8e84ff); }
+  .ft-panel .ag-img, .ag-img { width: 5.4rem; height: 5.4rem; aspect-ratio: auto; border: 0; background: transparent; border-radius: 1.2rem; object-fit: contain; filter: drop-shadow(0 10px 14px rgba(10,10,15,.18)); }
+  .ag-logo b { font-size: .78rem; font-weight: 600; color: #0a0a0f; white-space: nowrap; } .ag-logo small { margin-top: -.35rem; font-size: .66rem; color: #6b7280; }
+  .ag-card { position: absolute; right: 4%; top: 7%; bottom: 7%; width: 60%; display: flex; flex-direction: column; border-radius: 1rem; background: #fff; border: 1px solid #e4e4e7; box-shadow: 0 24px 50px -32px rgba(46,27,107,.5); overflow: hidden; transform-origin: 50% 60%; }
+  .ag-card.wob { animation: rzWob .55s cubic-bezier(.3,.7,.3,1); }
+  @keyframes rzWob { 0% { transform: none; } 25% { transform: translateY(3px) rotate(-.6deg); } 50% { transform: translateY(-2px) rotate(.45deg); } 75% { transform: translateY(1px) rotate(-.2deg); } 100% { transform: none; } }
+  .ag-head { padding: .55rem .85rem; font-weight: 600; font-size: .85rem; color: #0a0a0f; border-bottom: 1px solid #eef0f4; }
+  .ag-body { position: relative; flex: 1; min-height: 0; }
+  .ag-drop { position: absolute; inset: .8rem; border: 2px dashed #b9bdcc; border-radius: .8rem; display: grid; place-content: center; justify-items: center; gap: .4rem; color: #6b7280; font-size: .75rem; transition: border-color .2s, background-color .2s, opacity .3s; }
+  .ag-drop.hot { border-color: #8e84ff; background: rgba(142,132,255,.06); }
+  .ag-drop svg { width: 1.8rem; height: 1.8rem; }
+  .ag-shadow { position: absolute; z-index: 1; width: 5rem; height: 1.1rem; margin: -.55rem 0 0 -2.5rem; border-radius: 50%; background: rgba(10,10,15,1); opacity: 0; pointer-events: none; will-change: transform, filter, opacity; }
+  .ag-course { position: absolute; inset: 0; display: grid; grid-template-columns: 27% 1fr; opacity: 0; font-size: .6rem; }
+  .ag-side { background: #fafafa; border-right: 1px solid #eef0f4; }
+  .ag-sh { background: #4ea8f5; color: #0a0a0f; padding: .5rem .55rem .45rem; }
+  .ag-sh b { display: block; font-size: .72rem; font-weight: 700; line-height: 1.15; } .ag-sh small { display: block; margin-top: .45rem; padding-top: .25rem; border-top: 2px solid rgba(10,10,15,.25); font-size: .45rem; font-weight: 700; letter-spacing: .04em; }
+  .ag-ls { display: grid; } .ag-ls span { display: flex; align-items: center; gap: .3rem; padding: .4rem .55rem; border-bottom: 1px solid #f0f0f2; font-weight: 600; font-size: .52rem; } .ag-ls span::before { content: ''; width: .45rem; height: .3rem; border-top: 1px solid #555; border-bottom: 1px solid #555; }
+  .ag-ls span:first-child { background: #f0f0f2; }
+  .ag-main { position: relative; overflow: hidden; background: #fff; }
+  .ag-banner { position: relative; height: 38%; padding: .7rem 0 0 12%; color: #fff; background: radial-gradient(60% 80% at 80% 60%, #f3c7a6 0%, rgba(243,199,166,0) 60%), radial-gradient(40% 50% at 65% 85%, #e98d8d 0%, rgba(233,141,141,0) 70%), linear-gradient(180deg, #3e4a5e 0%, #5a6b7c 45%, #8a9aa0 75%, #c9b9a2 100%); }
+  .ag-banner::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(10,10,15,.45), rgba(10,10,15,0) 70%); }
+  .ag-banner > * { position: relative; z-index: 1; } .ag-banner i { display: block; width: 1.4rem; height: 2px; background: #fff; margin-bottom: .45rem; }
+  .ag .ag-banner p { margin: 0; max-width: 72%; font-weight: 700; font-size: .78rem; line-height: 1.35; color: #fff; text-shadow: 0 1px 3px rgba(0,0,0,.35); }
+  .ag-blocks { position: relative; padding: .55rem 12% 0; display: grid; gap: .55rem; }
+  .ag-blk { position: relative; will-change: transform; background: #fff; transition: box-shadow .25s; }
+  .ag-blk.lift { box-shadow: 0 16px 30px -14px rgba(10,10,15,.45); z-index: 3; }
+  .ag-h { font-weight: 700; font-size: .78rem; color: #0a0a0f; display: inline; }
+  .ag-h.sel { background: #b4d5fe; } .ag-caret { display: inline-block; width: 1px; height: .8rem; margin-left: 1px; vertical-align: -.1rem; background: #0a0a0f; animation: rzBlink 1s steps(1) infinite; }
+  @keyframes rzBlink { 50% { opacity: 0; } }
+  .ag .ag-p { margin: .25rem 0 0; max-width: none; color: #3f3f46; line-height: 1.45; font-family: Georgia, serif; font-size: .58rem; }
+  .ag-box { margin: 0 -6%; padding: .55rem 8% .6rem; background: #f4f4f6; text-align: center; }
+  .ag-box > div { background: #fff; padding: .5rem .6rem .55rem; box-shadow: 0 4px 12px -6px rgba(0,0,0,.25); }
+  .ag-box b { display: block; font-size: .68rem; color: #0a0a0f; } .ag .ag-box p { margin: .2rem auto .35rem; max-width: none; font-family: Georgia, serif; font-size: .52rem; color: #3f3f46; line-height: 1.4; }
+  .ag-btn { display: inline-block; padding: .2rem .9rem; border-radius: 999px; background: #4ea8f5; color: #fff; font-size: .45rem; font-weight: 700; letter-spacing: .05em; }
+  .ag-px { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 2; }
+  .ag-cur { position: absolute; left: 0; top: 0; z-index: 9; opacity: 0; pointer-events: none; filter: drop-shadow(0 2px 3px rgba(0,0,0,.25)); will-change: transform; }
+  .ag-cur svg { transition: transform .15s; transform-origin: 20% 15%; } .ag-cur.press svg { transform: scale(.85); }
+  @media (max-width: 700px) {
+    .ag-logo { left: 50%; top: 4%; margin: 0 0 0 -3.6rem; transform-origin: 50% 50%; }
+    .ag-card { left: 4%; right: 4%; width: auto; top: 34%; bottom: 4%; }
+  }
+
+  /* Mit KI generieren: Orbi + Liquid-Eingabe */
+  .ag-cam { position: absolute; inset: 0; transition: none; will-change: transform; }
+  .ag .ag-card { left: 4%; right: 4%; top: 6%; bottom: 25%; width: auto; }
+  .ag-empty { position: absolute; inset: 0; display: grid; place-content: center; justify-items: center; gap: .3rem; color: #9ca3af; font-size: .78rem; }
+  .ag-empty i { width: 2.2rem; height: 2.2rem; border-radius: .7rem; background: #f1f2f6; }
+  .ag-orbi { position: absolute; left: 4.5%; bottom: 5%; width: 4.4rem; height: 4.4rem; z-index: 4; transition: transform .15s; }
+  .ag-orbi .orbi { --orbi-size: 4.4rem; }
+  .ag-orbi.press { transform: scale(.92); }
+  .ag-in { position: absolute; left: calc(4.5% + 5.1rem); bottom: calc(5% + .55rem); height: 3.3rem; width: 0; max-width: 72%; z-index: 4; display: flex; align-items: center; gap: .6rem; padding: 0 .45rem 0 1.2rem; border-radius: 999px; background: rgba(255,255,255,.92); border: 1.5px solid #5b8def; box-shadow: 0 14px 30px -18px rgba(46,27,107,.55), inset 0 1px 0 rgba(255,255,255,.9); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); overflow: hidden; opacity: 0; white-space: nowrap; }
+  .ag-txt { flex: 1; min-width: 0; font-size: .92rem; color: #0a0a0f; overflow: hidden; text-overflow: clip; }
+  .ag-txt:empty::before { content: attr(data-ph); color: #6b7280; }
+  .ag-caret { display: inline-block; width: 1.5px; height: 1rem; margin-left: 1px; vertical-align: -.15rem; background: #0a0a0f; animation: rzBlink 1s steps(1) infinite; }
+  .ag-send { flex: none; width: 2.5rem; height: 2.5rem; border-radius: 50%; display: grid; place-items: center; background: linear-gradient(180deg, #5b8def, #2b5bd7); color: #fff; box-shadow: inset 0 1px 0 rgba(255,255,255,.4); transition: transform .15s; }
+  .ag-send svg { width: 1.1rem; height: 1.1rem; } .ag-send .s2 { display: none; } .ag-send.go .s1 { display: none; } .ag-send.go .s2 { display: block; }
+  .ag-send.press { transform: scale(.9); }
+  .ag .ag-banner { background: radial-gradient(55% 80% at 78% 65%, #ffb36b 0%, rgba(255,179,107,0) 60%), radial-gradient(40% 60% at 60% 90%, #ff6a3d 0%, rgba(255,106,61,0) 70%), linear-gradient(180deg, #2c2f3a 0%, #4a3f45 50%, #8a5a48 80%, #c27b4f 100%); }
+  @media (max-width: 700px) {
+    .ag .ag-card { left: 4%; right: 4%; top: 4%; bottom: 30%; }
+    .ag-in { left: 4%; right: 4%; bottom: calc(5% + 5rem); max-width: none; }
+  }
+
+  /* Articulate Rise: Import-Animation */
+  .pb { position: relative; isolation: isolate; aspect-ratio: 16 / 9; max-width: 100%; border: 1.5px solid var(--ink); border-radius: 1.5rem; background: var(--mist); overflow: hidden; font-family: 'Geist', sans-serif; user-select: none;
+    --gen-line: #a3a3ad; --gen-strong: #6c6c78; --gen-ink: rgba(13,13,20,.28); --gen-surface: #ffffff; --gen-text: #0a0a0f; --gen-muted: #8b8b95; --gen-dot: 2.1px; --gen-font: ui-monospace, SFMono-Regular, Menlo, monospace; }
+  @media (max-width: 700px) { .pb { aspect-ratio: auto; min-height: 30rem; } }
+  .pb-logo { position: absolute; z-index: 5; left: 7%; top: 50%; width: 7.2rem; margin-top: -4.2rem; display: grid; justify-items: center; gap: .45rem; transform-origin: 50% 50%; will-change: transform; }
+  .pb-tile { width: 5.2rem; height: 5.2rem; border-radius: 1.2rem; background: #fff; display: grid; place-items: center; box-shadow: 0 10px 24px -12px rgba(10,10,15,.35); border: 1px solid #e4e4e7; }
+  .pb-tile span { font-weight: 700; font-size: 1.05rem; letter-spacing: -.02em; color: #0a0a0f; }
+  .pb-tile i { display: block; width: 2.2rem; height: .32rem; margin-top: .3rem; border-radius: 999px; background: linear-gradient(90deg, #3B82F6, #8e84ff); }
+  .ft-panel .pb-img, .pb-img { width: 5.4rem; height: 5.4rem; aspect-ratio: auto; border: 0; background: transparent; border-radius: 1.2rem; object-fit: contain; filter: drop-shadow(0 10px 14px rgba(10,10,15,.18)); }
+  .pb-logo b { font-size: .78rem; font-weight: 600; color: #0a0a0f; white-space: nowrap; } .pb-logo small { margin-top: -.35rem; font-size: .66rem; color: #6b7280; }
+  .pb-card { position: absolute; right: 4%; top: 7%; bottom: 7%; width: 60%; display: flex; flex-direction: column; border-radius: 1rem; background: #fff; border: 1px solid #e4e4e7; box-shadow: 0 24px 50px -32px rgba(46,27,107,.5); overflow: hidden; transform-origin: 50% 60%; }
+  .pb-card.wob { animation: rzWob .55s cubic-bezier(.3,.7,.3,1); }
+  @keyframes rzWob { 0% { transform: none; } 25% { transform: translateY(3px) rotate(-.6deg); } 50% { transform: translateY(-2px) rotate(.45deg); } 75% { transform: translateY(1px) rotate(-.2deg); } 100% { transform: none; } }
+  .pb-head { padding: .55rem .85rem; font-weight: 600; font-size: .85rem; color: #0a0a0f; border-bottom: 1px solid #eef0f4; }
+  .pb-body { position: relative; flex: 1; min-height: 0; }
+  .pb-drop { position: absolute; inset: .8rem; border: 2px dashed #b9bdcc; border-radius: .8rem; display: grid; place-content: center; justify-items: center; gap: .4rem; color: #6b7280; font-size: .75rem; transition: border-color .2s, background-color .2s, opacity .3s; }
+  .pb-drop.hot { border-color: #8e84ff; background: rgba(142,132,255,.06); }
+  .pb-drop svg { width: 1.8rem; height: 1.8rem; }
+  .pb-shadow { position: absolute; z-index: 1; width: 5rem; height: 1.1rem; margin: -.55rem 0 0 -2.5rem; border-radius: 50%; background: rgba(10,10,15,1); opacity: 0; pointer-events: none; will-change: transform, filter, opacity; }
+  .pb-course { position: absolute; inset: 0; display: grid; grid-template-columns: 27% 1fr; opacity: 0; font-size: .6rem; }
+  .pb-side { background: #fafafa; border-right: 1px solid #eef0f4; }
+  .pb-sh { background: #4ea8f5; color: #0a0a0f; padding: .5rem .55rem .45rem; }
+  .pb-sh b { display: block; font-size: .72rem; font-weight: 700; line-height: 1.15; } .pb-sh small { display: block; margin-top: .45rem; padding-top: .25rem; border-top: 2px solid rgba(10,10,15,.25); font-size: .45rem; font-weight: 700; letter-spacing: .04em; }
+  .pb-ls { display: grid; } .pb-ls span { display: flex; align-items: center; gap: .3rem; padding: .4rem .55rem; border-bottom: 1px solid #f0f0f2; font-weight: 600; font-size: .52rem; } .pb-ls span::before { content: ''; width: .45rem; height: .3rem; border-top: 1px solid #555; border-bottom: 1px solid #555; }
+  .pb-ls span:first-child { background: #f0f0f2; }
+  .pb-main { position: relative; overflow: hidden; background: #fff; }
+  .pb-banner { position: relative; height: 38%; padding: .7rem 0 0 12%; color: #fff; background: radial-gradient(60% 80% at 80% 60%, #f3c7a6 0%, rgba(243,199,166,0) 60%), radial-gradient(40% 50% at 65% 85%, #e98d8d 0%, rgba(233,141,141,0) 70%), linear-gradient(180deg, #3e4a5e 0%, #5a6b7c 45%, #8a9aa0 75%, #c9b9a2 100%); }
+  .pb-banner::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(10,10,15,.45), rgba(10,10,15,0) 70%); }
+  .pb-banner > * { position: relative; z-index: 1; } .pb-banner i { display: block; width: 1.4rem; height: 2px; background: #fff; margin-bottom: .45rem; }
+  .pb .pb-banner p { margin: 0; max-width: 72%; font-weight: 700; font-size: .78rem; line-height: 1.35; color: #fff; text-shadow: 0 1px 3px rgba(0,0,0,.35); }
+  .pb-blocks { position: relative; padding: .55rem 12% 0; display: grid; gap: .55rem; }
+  .pb-blk { position: relative; will-change: transform; background: #fff; transition: box-shadow .25s; }
+  .pb-blk.lift { box-shadow: 0 16px 30px -14px rgba(10,10,15,.45); z-index: 3; }
+  .pb-h { font-weight: 700; font-size: .78rem; color: #0a0a0f; display: inline; }
+  .pb-h.sel { background: #b4d5fe; } .pb-caret { display: inline-block; width: 1px; height: .8rem; margin-left: 1px; vertical-align: -.1rem; background: #0a0a0f; animation: rzBlink 1s steps(1) infinite; }
+  @keyframes rzBlink { 50% { opacity: 0; } }
+  .pb .pb-p { margin: .25rem 0 0; max-width: none; color: #3f3f46; line-height: 1.45; font-family: Georgia, serif; font-size: .58rem; }
+  .pb-box { margin: 0 -6%; padding: .55rem 8% .6rem; background: #f4f4f6; text-align: center; }
+  .pb-box > div { background: #fff; padding: .5rem .6rem .55rem; box-shadow: 0 4px 12px -6px rgba(0,0,0,.25); }
+  .pb-box b { display: block; font-size: .68rem; color: #0a0a0f; } .pb .pb-box p { margin: .2rem auto .35rem; max-width: none; font-family: Georgia, serif; font-size: .52rem; color: #3f3f46; line-height: 1.4; }
+  .pb-btn { display: inline-block; padding: .2rem .9rem; border-radius: 999px; background: #4ea8f5; color: #fff; font-size: .45rem; font-weight: 700; letter-spacing: .05em; }
+  .pb-px { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 2; }
+  .pb-cur { position: absolute; left: 0; top: 0; z-index: 9; opacity: 0; pointer-events: none; filter: drop-shadow(0 2px 3px rgba(0,0,0,.25)); will-change: transform; }
+  .pb-cur svg { transition: transform .15s; transform-origin: 20% 15%; } .pb-cur.press svg { transform: scale(.85); }
+  @media (max-width: 700px) {
+    .pb-logo { left: 50%; top: 4%; margin: 0 0 0 -3.6rem; transform-origin: 50% 50%; }
+    .pb-card { left: 4%; right: 4%; width: auto; top: 34%; bottom: 4%; }
+  }
+
+  /* Flexibel veröffentlichen */
+  .pb .pb-card { left: 4%; right: 4%; top: 6%; bottom: 6%; width: auto; }
+  .pb .pb-head { display: flex; align-items: center; gap: .5rem; }
+  .pb-head em { font-style: normal; font-weight: 400; color: #6b7280; font-size: .78rem; }
+  .pb-pub { margin-left: auto; padding: .38rem .95rem; border-radius: 999px; background: #0a0a0f; color: #fff; font-size: .76rem; font-weight: 600; transition: transform .15s; }
+  .pb-pub.press { transform: scale(.93); }
+  .pb .pb-course { opacity: 1; }
+  .pb-modal { position: absolute; inset: 0; z-index: 6; display: grid; place-items: center; background: rgba(10,10,15,.3); opacity: 0; pointer-events: none; transition: opacity .3s; }
+  .pb-modal.on { opacity: 1; }
+  .pb-box { width: min(90%, 30rem); padding: 1.1rem 1.1rem 1.15rem; border-radius: 1rem; background: #fff; box-shadow: 0 30px 60px -26px rgba(10,10,15,.55); transform: translateY(10px) scale(.97); transition: transform .35s cubic-bezier(.2,.8,.2,1); font-family: 'Geist', sans-serif; }
+  .pb-modal.on .pb-box { transform: none; }
+  .pb-box > b { display: block; font-size: .95rem; font-weight: 600; color: #0a0a0f; }
+  .pb-two { display: grid; grid-template-columns: 1fr 1fr; gap: .6rem; margin-top: .8rem; }
+  .pb-opt { display: flex; align-items: center; gap: .6rem; padding: .75rem .8rem; border-radius: .8rem; box-shadow: inset 0 0 0 1.5px #e4e4e7; transition: box-shadow .2s, background-color .2s, transform .15s; }
+  .pb-opt i { flex: none; width: 2rem; height: 2rem; border-radius: .6rem; display: grid; place-items: center; background: #f1f2f6; color: #0a0a0f; }
+  .pb-opt i svg { width: 1.1rem; height: 1.1rem; }
+  .pb-opt strong { display: block; font-size: .82rem; font-weight: 600; color: #0a0a0f; } .pb-opt small { display: block; font-size: .66rem; color: #6b7280; margin-top: .1rem; }
+  .pb-opt.sel { box-shadow: inset 0 0 0 2px #3B82F6; background: #f3f7ff; } .pb-opt.sel i { background: #3B82F6; color: #fff; } .pb-opt.press { transform: scale(.97); }
+  .pb-more { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .45s cubic-bezier(.2,.8,.2,1); }
+  .pb-more.on { grid-template-rows: 1fr; } .pb-more > div { overflow: hidden; }
+  .pb-rows { display: grid; gap: .4rem; padding-top: .75rem; }
+  .pb-row { display: flex; align-items: center; gap: .65rem; padding: .55rem .7rem; border-radius: .7rem; box-shadow: inset 0 0 0 1px #e4e4e7; opacity: 0; transform: translateY(-6px); transition: opacity .3s, transform .3s, box-shadow .2s, background-color .2s; }
+  .pb-more.on .pb-row { opacity: 1; transform: none; }
+  .pb-more.on .pb-row:nth-child(2) { transition-delay: .08s; } .pb-more.on .pb-row:nth-child(3) { transition-delay: .16s; }
+  .pb-row u { flex: none; width: .95rem; height: .95rem; border-radius: 50%; box-shadow: inset 0 0 0 1.5px #9ca3af; text-decoration: none; transition: box-shadow .2s; }
+  .pb-row strong { font-size: .8rem; font-weight: 600; color: #0a0a0f; } .pb-row small { margin-left: auto; font-size: .66rem; color: #6b7280; }
+  .pb-row.sel { box-shadow: inset 0 0 0 1.5px #3B82F6; background: #f3f7ff; } .pb-row.sel u { box-shadow: inset 0 0 0 4.5px #3B82F6; }
+  .pb-pw { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .4s ease; } .pb-pw.on { grid-template-rows: 1fr; } .pb-pw > div { overflow: hidden; }
+  .pb-pw span { display: flex; justify-content: space-between; align-items: center; margin-top: .45rem; padding: .5rem .75rem; border-radius: .6rem; background: #f4f4f7; font-size: .76rem; color: #0a0a0f; letter-spacing: .12em; }
+  .pb-pw span em { font-style: normal; letter-spacing: 0; color: #6b7280; font-size: .68rem; }
+  @media (max-width: 700px) { .pb-two { grid-template-columns: 1fr; } .pb-row small { display: none; } .pb-head em { display: none; } }
+
+  .sx-ov { overflow: visible; }
+  .sx-dd { position: relative; }
+  .sx-dd .sx-pill b { font-weight: 500; }
+  .st .sx-dd b[data-on]:not(.in) { display: none; }
+  .st .sx-dd b[data-on] { transform: none; }
+  .sx-menu { position: absolute; right: 0; top: calc(100% + .35rem); z-index: 5; display: grid; min-width: 12rem; padding: .25rem; border-radius: .75rem; background: #fff; box-shadow: 0 16px 36px -14px rgba(0,0,0,.35); }
+  .sx-menu i { font-style: normal; padding: .45rem .65rem; border-radius: .5rem; font-size: .82rem; color: #0a0a0f; transition: transform .15s; }
+  .sx-menu i.hl { background: #eef3ff; color: #2b4fd8; font-weight: 600; }
+
+  /* Moodle-Kurs generieren */
+  .mo { padding: 0; }
+  .mo-cam { position: absolute; inset: 0; transform-origin: 91% 90%; transition: transform 1s cubic-bezier(.45,0,.2,1); }
+  .mo-cam.sel { transform: scale(1.9); }
+  .mo-win { position: absolute; left: 5%; right: 5%; top: 6%; bottom: 6%; display: flex; flex-direction: column; border-radius: .9rem; background: #fff; border: 1px solid #e4e4e7; box-shadow: 0 24px 50px -32px rgba(46,27,107,.5); overflow: hidden; font-family: 'Geist', sans-serif; }
+  .mo-nav { display: flex; align-items: center; gap: .55rem; padding: .45rem .8rem; border-bottom: 1px solid #eceef2; }
+  .mo-nav b { width: 1.3rem; height: 1.3rem; border-radius: .35rem; background: #f98012; }
+  .mo-nav span { width: 2.6rem; height: .38rem; border-radius: 999px; background: #e4e4e7; } .mo-nav span:nth-of-type(2) { width: 2rem; } .mo-nav span:nth-of-type(3) { width: 3rem; }
+  .mo-nav i { margin-left: auto; width: 1.2rem; height: 1.2rem; border-radius: 50%; background: #e4e4e7; }
+  .mo-body { flex: 1; min-height: 0; display: grid; grid-template-columns: 22% 1fr; }
+  .mo-idx { border-right: 1px solid #eceef2; padding: .7rem .6rem; display: grid; align-content: start; gap: .45rem; }
+  .mo-idx span { height: .36rem; border-radius: 999px; background: #e9eaee; } .mo-idx span:nth-child(odd) { width: 80%; } .mo-idx span.on { background: #f98012; opacity: .55; }
+  .mo-main { padding: .7rem .9rem; display: grid; align-content: start; gap: .5rem; position: relative; }
+  .mo-title { font-weight: 700; font-size: .92rem; color: #1d2125; }
+  .mo-tabs { display: flex; gap: .7rem; padding-bottom: .35rem; border-bottom: 1px solid #eceef2; } .mo-tabs span { height: .34rem; width: 2.4rem; border-radius: 999px; background: #e4e4e7; } .mo-tabs span:first-child { background: #0f6cbf; opacity: .6; }
+  .mo-sec { border: 1px solid #e6e7eb; border-radius: .5rem; padding: .45rem .55rem; display: grid; gap: .32rem; }
+  .mo-sec > b { font-size: .7rem; font-weight: 700; color: #1d2125; }
+  .mo-act { display: flex; align-items: center; gap: .5rem; padding: .25rem .3rem; border-radius: .35rem; font-size: .66rem; color: #1d2125; }
+  .mo-act i { flex: none; width: 1.15rem; height: 1.15rem; border-radius: .3rem; }
+  .mo-act em { font-style: normal; margin-left: auto; height: .3rem; width: 2rem; border-radius: 999px; background: #eceef2; }
+  .c-pg i { background: #399be2; } .c-vd i { background: #ea4ca3; } .c-qz i { background: #f7634d; } .c-as i { background: #7d4bd6; } .c-fo i { background: #11a676; }
+  .mo-foot { position: absolute; right: .9rem; bottom: .8rem; display: flex; align-items: center; gap: .6rem; }
+  .mo-place { padding: .45rem 1rem; border-radius: .5rem; background: #f98012; color: #fff; font-size: .74rem; font-weight: 700; box-shadow: 0 10px 20px -12px rgba(249,128,18,.8); transition: transform .15s; }
+  .mo-place.press { transform: scale(.94); }
+  .mo-ok { font-size: .68rem; font-weight: 600; color: #15803d; white-space: nowrap; }
+  .mo-chat { position: absolute; left: 0; right: 0; top: 42%; z-index: 3; display: flex; justify-content: center; pointer-events: none; }
+  .mo-bub { max-width: 62%; padding: 1rem 1.3rem; border-radius: 1.2rem 1.2rem .3rem 1.2rem; background: #0a0a0f; color: #fff; font-size: 1.05rem; line-height: 1.4; box-shadow: 0 24px 40px -20px rgba(10,10,15,.55); }
+  .st .mo-bub[data-on] { transform: translateY(46px); transition: opacity .5s ease, transform .8s cubic-bezier(.2,.8,.2,1); }
+  .st .mo-bub.in { transform: none; }
+  .st .mo-bub.sel { transform: translateY(-60px); }
+  .st .mo-bub.sel:not(.in) { transform: translateY(-90px); }
+  @media (max-width: 700px) { .mo-body { grid-template-columns: 1fr; } .mo-idx { display: none; } .mo-bub { max-width: 84%; font-size: .9rem; } .mo-cam { transform-origin: 80% 92%; } }
+
+  /* Übungen erstellen */
+  .ue { padding: 0; }
+  .ue-cam { position: absolute; inset: 0; transform-origin: 88% 90%; transition: transform 1s cubic-bezier(.45,0,.2,1); }
+  .ue-cam.sel { transform: scale(1.9); }
+  .ue-win { position: absolute; left: 6%; right: 6%; top: 6%; bottom: 6%; display: flex; flex-direction: column; border-radius: 1rem; background: #fff; border: 1px solid #e4e4e7; box-shadow: 0 24px 50px -32px rgba(46,27,107,.5); overflow: hidden; font-family: 'Geist', sans-serif; }
+  .ue-head { display: flex; align-items: baseline; gap: .5rem; padding: .6rem .9rem; border-bottom: 1px solid #eef0f4; font-weight: 600; font-size: .88rem; color: #0a0a0f; }
+  .ue-head em { font-style: normal; font-weight: 400; font-size: .78rem; color: #6b7280; }
+  .ue-body { position: relative; flex: 1; min-height: 0; padding: .9rem; }
+  .ue-opts { position: absolute; inset: .9rem; display: grid; grid-template-columns: repeat(3, 1fr); gap: .7rem; align-content: center; }
+  .st .ue-opts[data-on]:not(.in) { pointer-events: none; }
+  .ue-opt { padding: 1rem .8rem; border-radius: .85rem; box-shadow: inset 0 0 0 1.5px #e4e4e7; text-align: center; transition: box-shadow .2s, background-color .2s, transform .15s; }
+  .ue-opt i { display: grid; place-items: center; width: 2.4rem; height: 2.4rem; margin: 0 auto .55rem; border-radius: .75rem; background: #f1f2f6; font-style: normal; font-size: 1.1rem; }
+  .ue-opt:first-child i { background: linear-gradient(135deg, #3B82F6, #B47FFF); color: #fff; }
+  .ue-opt strong { display: block; font-size: .86rem; font-weight: 600; color: #0a0a0f; } .ue-opt small { display: block; margin-top: .2rem; font-size: .68rem; color: #6b7280; }
+  .ue-opt.sel { box-shadow: inset 0 0 0 2px #3B82F6; background: #f3f7ff; } .ue-opt.press { transform: scale(.96); }
+  .ue-set { display: grid; grid-template-columns: 1fr 1fr; gap: .55rem; }
+  .ue-ex { padding: .6rem .7rem; border-radius: .7rem; box-shadow: inset 0 0 0 1px #e4e4e7; background: #fff; }
+  .ue-ex span { display: inline-block; padding: .12rem .45rem; border-radius: 999px; background: #eef3ff; color: #2b4fd8; font-size: .6rem; font-weight: 600; }
+  .ue-ex b { display: block; margin-top: .35rem; font-size: .76rem; font-weight: 600; color: #0a0a0f; line-height: 1.3; }
+  .ue-ex p { margin: .35rem 0 0; display: flex; gap: .3rem; flex-wrap: wrap; } .ue-ex p i { height: .42rem; width: 3.2rem; border-radius: 999px; background: #eceef2; } .ue-ex p i:nth-child(2) { width: 2.2rem; } .ue-ex p i:nth-child(3) { width: 2.8rem; }
+  .ue-foot { position: absolute; right: .9rem; bottom: .8rem; display: flex; align-items: center; gap: .6rem; }
+  .ue-btn { padding: .5rem 1rem; border-radius: 999px; background: #0a0a0f; color: #fff; font-size: .76rem; font-weight: 600; transition: transform .15s; }
+  .ue-btn.press { transform: scale(.94); }
+  .ue-ok { font-size: .7rem; font-weight: 600; color: #15803d; white-space: nowrap; }
+  .ft-panel .ue .ue-ex p { margin: .35rem 0 0; max-width: none; }
+  @media (max-width: 700px) { .ue-opts { grid-template-columns: 1fr; } .ue-set { grid-template-columns: 1fr; } .ue-ex:nth-child(n+3) { display: none; } }
+
+  /* Steuerung über MCP */
+  .mc { position: relative; isolation: isolate; aspect-ratio: 16 / 9; max-width: 100%; border: 1.5px solid var(--ink); border-radius: 1.5rem; background: var(--mist); overflow: hidden; font-family: 'Geist', sans-serif; user-select: none; }
+  @media (max-width: 700px) { .mc { aspect-ratio: auto; min-height: 30rem; } }
+  .mc-l { position: absolute; left: 4%; top: 12%; bottom: 12%; width: 24%; border-radius: 1rem; background: #fff; border: 1px solid #e4e4e7; box-shadow: 0 20px 40px -30px rgba(46,27,107,.45); display: flex; flex-direction: column; z-index: 2; }
+  .mc-h { padding: .6rem .85rem; font-weight: 600; font-size: .88rem; color: #0a0a0f; border-bottom: 1px solid #eef0f4; }
+  .mc-cl { flex: 1; display: grid; grid-template-rows: 1fr 1fr; }
+  .mc-c { display: grid; place-content: center; justify-items: center; gap: .4rem; font-size: .76rem; font-weight: 600; color: #0a0a0f; }
+  .mc-c + .mc-c { border-top: 1px solid #f0f1f4; }
+  .mc-ic { width: 3.2rem; height: 3.2rem; border-radius: .9rem; display: grid; place-items: center; background: #f0eee6; box-shadow: inset 0 0 0 1px rgba(0,0,0,.05); transition: box-shadow .25s, transform .15s; }
+  .mc-ic img { width: 1.6rem; height: 1.6rem; display: block; border: 0; background: transparent; aspect-ratio: auto; border-radius: 0; }
+  .ft-panel .mc-ic img { width: 1.6rem; height: 1.6rem; border: 0; background: transparent; aspect-ratio: auto; border-radius: 0; }
+  .mc-c:last-child .mc-ic { background: #fff; box-shadow: inset 0 0 0 1px #e4e4e7; }
+  .mc-c.on .mc-ic { box-shadow: 0 0 0 3px #fff, 0 0 0 5px #d97757, 0 10px 24px -8px rgba(217,119,87,.6); }
+  .mc-c.press .mc-ic { transform: scale(.93); }
+  .mc-r { position: absolute; right: 4%; top: 8%; bottom: 8%; width: 52%; border-radius: 1rem; background: #fff; border: 1px solid #e4e4e7; box-shadow: 0 24px 50px -32px rgba(46,27,107,.5); display: flex; flex-direction: column; overflow: hidden; z-index: 2; }
+  .mc-r .mc-h { display: flex; align-items: center; gap: .5rem; } .mc-badge { margin-left: auto; padding: .15rem .55rem; border-radius: 999px; background: #fbeee8; color: #b4532f; font-size: .62rem; font-weight: 600; opacity: 0; transition: opacity .3s; } .mc-badge.on { opacity: 1; }
+  .mc-cv { flex: 1; min-height: 0; padding: .7rem .8rem; display: grid; align-content: start; gap: .5rem; position: relative; }
+  .mc-ban { height: 3.4rem; border-radius: .55rem; padding: .55rem .7rem; color: #fff; font-weight: 700; font-size: .8rem; background: linear-gradient(120deg, #2e1b6b, #5b6dff 60%, #8e84ff); transition: filter .6s; display: flex; align-items: flex-end; }
+  .mc-ban.alt { filter: hue-rotate(150deg) saturate(1.2); }
+  .mc-blocks { position: relative; display: grid; gap: .45rem; }
+  .mc-b { padding: .5rem .6rem; border-radius: .55rem; box-shadow: inset 0 0 0 1px #e8e9ee; background: #fff; font-size: .68rem; color: #0a0a0f; will-change: transform; transition: transform .45s cubic-bezier(.2,.8,.2,1), box-shadow .2s; }
+  .mc-b b { display: block; font-size: .72rem; } .mc-b i { display: block; height: .32rem; margin-top: .3rem; border-radius: 999px; background: #eceef2; width: 80%; }
+  .mc-b.hot { box-shadow: inset 0 0 0 1.5px #d97757; }
+  .mc-new { opacity: 0; transform: scale(.94); transition: opacity .35s, transform .35s cubic-bezier(.2,.8,.2,1); } .mc-new.on { opacity: 1; transform: none; }
+  .mc-caret { display: inline-block; width: 1.5px; height: .85rem; margin-left: 1px; vertical-align: -.12rem; background: #fff; animation: rzBlink 1s steps(1) infinite; }
+  .mc-svg { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 1; pointer-events: none; overflow: visible; }
+  .mc-svg path { fill: none; stroke-width: 2; stroke-linecap: round; }
+  .mc-svg circle { filter: url(#mcGlow); }
+  .mc-cur { position: absolute; left: 0; top: 0; z-index: 9; opacity: 0; pointer-events: none; filter: drop-shadow(0 2px 3px rgba(0,0,0,.25)); will-change: transform; }
+  .mc-cur svg { transition: transform .15s; transform-origin: 20% 15%; } .mc-cur.press svg { transform: scale(.85); }
+  @media (max-width: 700px) {
+    .mc-l { left: 4%; right: 4%; width: auto; top: 4%; bottom: auto; height: 26%; } .mc-cl { grid-template-rows: none; grid-template-columns: 1fr 1fr; } .mc-c + .mc-c { border-top: 0; border-left: 1px solid #f0f1f4; }
+    .mc-r { left: 4%; right: 4%; width: auto; top: 40%; bottom: 4%; }
+  }
+
+  /* Figma Import */
+  .fg { position: relative; isolation: isolate; aspect-ratio: 16 / 9; max-width: 100%; border: 1.5px solid var(--ink); border-radius: 1.5rem; background: var(--mist); overflow: hidden; font-family: 'Geist', sans-serif; user-select: none;
+    --gen-line: #a3a3ad; --gen-strong: #6c6c78; --gen-ink: rgba(13,13,20,.28); --gen-surface: #ffffff; --gen-text: #0a0a0f; --gen-muted: #8b8b95; --gen-dot: 2.1px; --gen-font: ui-monospace, SFMono-Regular, Menlo, monospace; }
+  @media (max-width: 700px) { .fg { aspect-ratio: auto; min-height: 30rem; } }
+  .fg-src { position: absolute; left: 6%; top: 50%; transform: translateY(-50%); display: grid; justify-items: center; gap: .45rem; font-size: .8rem; font-weight: 600; color: #0a0a0f; z-index: 2; }
+  .fg-src img, .ft-panel .fg-src img { width: 5.2rem; height: 5.2rem; aspect-ratio: auto; border: 0; background: transparent; border-radius: 1.2rem; object-fit: contain; filter: drop-shadow(0 10px 14px rgba(10,10,15,.18)); }
+  .fg-card { position: absolute; right: 4%; top: 7%; bottom: 7%; width: 64%; border-radius: 1rem; background: #fff; border: 1px solid #e4e4e7; box-shadow: 0 24px 50px -32px rgba(46,27,107,.5); display: flex; flex-direction: column; overflow: hidden; }
+  .fg-head { display: flex; align-items: center; gap: .5rem; padding: .55rem .85rem; border-bottom: 1px solid #eef0f4; font-weight: 600; font-size: .85rem; color: #0a0a0f; }
+  .fg-head em { font-style: normal; font-weight: 400; font-size: .72rem; color: #6b7280; }
+  .fg-cv { position: relative; flex: 1; min-height: 0; background-color: #fafafb; background-image: radial-gradient(#d9dbe3 1px, transparent 1.2px); background-size: 16px 16px; }
+  .fg-btns { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; gap: .7rem; transition: opacity .35s; z-index: 3; }
+  .fg-btns.off { opacity: 0; pointer-events: none; }
+  .fg-b { padding: .6rem 1.1rem; border-radius: 999px; font-size: .82rem; font-weight: 600; background: #fff; color: #0a0a0f; box-shadow: inset 0 0 0 1.5px #d4d4d8; transition: transform .15s; }
+  .fg-b.main { background: #0a0a0f; color: #fff; box-shadow: none; } .fg-b.press { transform: scale(.95); }
+  .fg-art { position: absolute; inset: 0; opacity: 0; }
+  .fg-frame { position: absolute; left: 7%; top: 10%; width: 62%; height: 78%; border-radius: .7rem; background: linear-gradient(150deg, #2e1b6b 0%, #4d4bd0 55%, #8e84ff 100%); box-shadow: 0 18px 34px -20px rgba(46,27,107,.65); }
+  .fg-frame::after { content: 'Frame'; position: absolute; left: 0; top: -1.15rem; font-size: .58rem; color: #6b7280; }
+  .fg-el { position: absolute; will-change: transform; transition: box-shadow .2s; border-radius: .35rem; }
+  .fg-el.sel { box-shadow: 0 0 0 1.5px #0d99ff; }
+  .fg-el.sel::before, .fg-el.sel::after { content: ''; position: absolute; width: 6px; height: 6px; background: #fff; border: 1.5px solid #0d99ff; }
+  .fg-el.sel::before { left: -4px; top: -4px; } .fg-el.sel::after { right: -4px; bottom: -4px; }
+  .fg-kick { left: 11%; top: 17%; color: rgba(255,255,255,.75); font-size: .6rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; padding: .1rem .15rem; }
+  .fg-t { left: 11%; top: 24%; color: #fff; font-size: 1.15rem; font-weight: 700; letter-spacing: -.02em; line-height: 1.1; padding: .15rem .2rem; max-width: 34%; }
+  .fg-img { left: 44%; top: 18%; width: 22%; height: 40%; background: radial-gradient(60% 70% at 70% 60%, #ffb36b 0%, rgba(255,179,107,0) 65%), linear-gradient(160deg, #ff7eaf, #ff8b5c 60%, #ffcf8a); border-radius: .55rem; }
+  .fg-chip { padding: .28rem .55rem; border-radius: 999px; background: #fff; color: #2e1b6b; font-size: .62rem; font-weight: 700; box-shadow: 0 6px 12px -8px rgba(0,0,0,.35); }
+  .fg-c1 { left: 11%; top: 66%; } .fg-c2 { left: 25%; top: 66%; } .fg-c3 { left: 41%; top: 66%; }
+  .fg-cur { position: absolute; left: 0; top: 0; z-index: 9; opacity: 0; pointer-events: none; filter: drop-shadow(0 2px 3px rgba(0,0,0,.25)); will-change: transform; }
+  .fg-cur svg { transition: transform .15s; transform-origin: 20% 15%; } .fg-cur.press svg { transform: scale(.85); }
+  @media (max-width: 700px) {
+    .fg-src { left: 50%; top: 4%; transform: translateX(-50%); } .fg-src img, .ft-panel .fg-src img { width: 3.6rem; height: 3.6rem; }
+    .fg-card { left: 4%; right: 4%; width: auto; top: 28%; bottom: 4%; } .fg-btns { flex-direction: column; } .fg-t { font-size: .9rem; }
+  }
+</style>
 <style id="kv-style">
   /* Abschnitt „Funktionen ansehen“ mit CI-Hintergrund und Video-Modal */
   .kv { position: relative; isolation: isolate; overflow: hidden; padding: 11rem 1.25rem 8rem; text-align: center; }
@@ -1354,9 +1724,80 @@ var here=location.pathname.replace(/\/index\.html$/,'/');document.querySelectorA
       <span class="eyebrow">Features</span>
       <h2>Explore more features in the Creator.</h2>
       <div class="ft">
-        <div class="ft-tabs" role="tablist" aria-label="Features of the Creator"><button type="button" role="tab" id="ft-tab-0" aria-controls="ft-panel" aria-selected="true" class="ft-tab" data-i="0">Articulate Rise</button><button type="button" role="tab" id="ft-tab-1" aria-controls="ft-panel" aria-selected="false" class="ft-tab" data-i="1">Text documents</button><button type="button" role="tab" id="ft-tab-2" aria-controls="ft-panel" aria-selected="false" class="ft-tab" data-i="2">Generate with AI</button><button type="button" role="tab" id="ft-tab-3" aria-controls="ft-panel" aria-selected="false" class="ft-tab" data-i="3">Figma import</button><button type="button" role="tab" id="ft-tab-4" aria-controls="ft-panel" aria-selected="false" class="ft-tab" data-i="4">Over 7 million stock images</button><button type="button" role="tab" id="ft-tab-5" aria-controls="ft-panel" aria-selected="false" class="ft-tab" data-i="5">Publish your way</button><button type="button" role="tab" id="ft-tab-6" aria-controls="ft-panel" aria-selected="false" class="ft-tab" data-i="6">Connect an AI agent and knowledge base</button><button type="button" role="tab" id="ft-tab-7" aria-controls="ft-panel" aria-selected="false" class="ft-tab" data-i="7">Create Moodle courses</button><button type="button" role="tab" id="ft-tab-8" aria-controls="ft-panel" aria-selected="false" class="ft-tab" data-i="8">Create exercises</button><button type="button" role="tab" id="ft-tab-9" aria-controls="ft-panel" aria-selected="false" class="ft-tab" data-i="9">Control via MCP</button></div>
-        <div class="ft-panel" id="ft-panel" role="tabpanel" aria-labelledby="ft-tab-0" aria-live="polite"><div class="st" data-t="700,900,1300,900,2200,1100,2600"><div class="sx-two"><div class="sx-card"><div class="sx-h">Import</div><div class="sx-drop"><span data-on="1" class="sx-file f-rise">CostAccounting_Rise.zip</span></div><div class="sx-prog" data-on="2"><i></i><span>Reading SCORM package from Rise …</span></div></div><div class="sx-card"><div class="sx-h">Edit in the Creator</div><div class="sx-list"><span data-on="3">Introduction · Text and image</span><span data-on="3" data-cur="4">Cost types · Accordion</span><span data-on="3">Quiz · 5 questions</span></div><div class="sx-slide" data-on="4" data-gen="4"><b>New: flashcards on cost types</b><p>Block added and saved</p></div><div class="sx-link" data-on="5"><span>CostAccounting_v2.zip</span><span class="sx-btn" data-cur="5">Export</span></div><div class="sx-ok" data-on="6">✓ SCORM package exported</div></div></div><span class="st-cur" aria-hidden="true"><svg viewBox="0 0 24 24" width="38" height="38"><path d="M5 3l14 8-6.2 1.6L10 19z" fill="#0a0a0f" stroke="#fff" stroke-width="1.4" stroke-linejoin="round"/></svg></span></div><h3>Articulate Rise</h3><p>Import SCORM packages from Rise and edit, extend, save and export them right in the Creator.</p></div>
-        <template data-i="0"><div class="st" data-t="700,900,1300,900,2200,1100,2600"><div class="sx-two"><div class="sx-card"><div class="sx-h">Import</div><div class="sx-drop"><span data-on="1" class="sx-file f-rise">CostAccounting_Rise.zip</span></div><div class="sx-prog" data-on="2"><i></i><span>Reading SCORM package from Rise …</span></div></div><div class="sx-card"><div class="sx-h">Edit in the Creator</div><div class="sx-list"><span data-on="3">Introduction · Text and image</span><span data-on="3" data-cur="4">Cost types · Accordion</span><span data-on="3">Quiz · 5 questions</span></div><div class="sx-slide" data-on="4" data-gen="4"><b>New: flashcards on cost types</b><p>Block added and saved</p></div><div class="sx-link" data-on="5"><span>CostAccounting_v2.zip</span><span class="sx-btn" data-cur="5">Export</span></div><div class="sx-ok" data-on="6">✓ SCORM package exported</div></div></div><span class="st-cur" aria-hidden="true"><svg viewBox="0 0 24 24" width="38" height="38"><path d="M5 3l14 8-6.2 1.6L10 19z" fill="#0a0a0f" stroke="#fff" stroke-width="1.4" stroke-linejoin="round"/></svg></span></div><h3>Articulate Rise</h3><p>Import SCORM packages from Rise and edit, extend, save and export them right in the Creator.</p></template><template data-i="1"><div class="st" data-t="700,500,500,500,500,1300,500,450,450,450,2600"><div class="sx-two"><div class="sx-card"><div class="sx-h">Upload material</div><div class="sx-drop"><span data-on="1" class="sx-file f-doc">Script.docx</span><span data-on="2" class="sx-file f-ppt">Slides.pptx</span><span data-on="3" class="sx-file f-pdf">Handout.pdf</span><span data-on="4" class="sx-file f-doc">Notes.md</span></div><div class="sx-prog" data-on="5"><i></i><span>Creator is converting …</span></div></div><div class="sx-card"><div class="sx-h">Your e-learning</div><div class="sx-list"><span data-on="6">Chapter 1 · Text and image</span><span data-on="7">Chapter 2 · Accordion</span><span data-on="8">Chapter 3 · Flashcards</span><span data-on="9">Quiz · 8 questions</span></div></div></div></div><h3>Text documents</h3><p>Create interactive e-learning from PDF, Word, PowerPoint or Markdown. The Creator turns your documents into chapters with interactive modules.</p></template><template data-i="2"><div class="st" data-t="700,1300,1200,500,500,500,2300,2600"><div class="sx-two"><div class="sx-card sx-agent"><div class="sx-h">AI assistant</div><div class="sx-chat"><div class="s-msg s-me" data-on="1">Create an e-learning course on the price floor for apprentices, with a quiz. <b>Script_Module4.pdf</b></div><div class="s-msg s-ai" data-on="2">Sure. I’ll set up four chapters with learning objectives, flashcards and a final quiz.</div></div></div><div class="sx-card"><div class="sx-h">New e-learning</div><div class="sx-list"><span data-on="3">1. Costs at a glance</span><span data-on="4">2. Calculate the price floor</span><span data-on="5">3. Assess extra orders</span><span data-on="6">Quiz · 8 questions</span></div><div class="sx-slide" data-on="6" data-gen="6"><b>Understanding the price floor</b><p>Short term: variable costs per unit</p></div></div></div></div><h3>Generate with AI</h3><p>Build e-learning by hand or let the AI assistant generate new courses from a short text or from files.</p></template><template data-i="3"><div class="st" data-t="900,1100,2600,900,2600"><div class="sx-two"><div class="sx-card sx-figma"><div class="sx-fbar"><i></i><i></i><i></i><span>Figma · Cost accounting slides</span></div><div class="sx-frame"><div class="fx-title"></div><div class="fx-text"></div><div class="fx-text s"></div><div class="fx-row"><span></span><span></span><span></span></div></div><span class="sx-btn sx-imp" data-cur="1">Import into Creator</span></div><div class="sx-card"><div class="sx-h">Creator</div><div class="sx-slide" data-on="2" data-gen="2"><b>Cost types at a glance</b><p>Tell fixed and variable costs apart</p><div class="fx-row c"><span>Fixed</span><span>Variable</span><span>Mixed costs</span></div></div><div class="sx-pal" data-on="3"><span style="background:#2e1b6b"></span><span style="background:#5b6dff"></span><span style="background:#ff7eaf"></span><em>Brand colours applied</em></div></div></div><span class="st-cur" aria-hidden="true"><svg viewBox="0 0 24 24" width="38" height="38"><path d="M5 3l14 8-6.2 1.6L10 19z" fill="#0a0a0f" stroke="#fff" stroke-width="1.4" stroke-linejoin="round"/></svg></span></div><h3>Figma import</h3><p>Apply brand templates from Figma to your entire e-learning course or import individual frames through the native integration.</p></template><template data-i="4"><div class="st" data-t="800,1300,900,1100,900,2800"><div class="sx-card sx-wide"><div class="sx-h">Choose image <span class="sx-search" data-on="1">Office calculation</span></div><div class="sx-grid" data-on="2"><i class="g1"></i><i class="g2"></i><i class="g3" data-cur="3"></i><i class="g4"></i><i class="g5"></i><i class="g6"></i></div><div class="sx-credit" data-on="4"><i class="g3"></i><div><b>Image added</b><small>Author and licence are saved with the image and shown in the course.</small></div></div></div><span class="st-cur" aria-hidden="true"><svg viewBox="0 0 24 24" width="38" height="38"><path d="M5 3l14 8-6.2 1.6L10 19z" fill="#0a0a0f" stroke="#fff" stroke-width="1.4" stroke-linejoin="round"/></svg></span></div><h3>Over 7 million stock images</h3><p>Extensive stock libraries with automatic image credits in your e-learning. Search yourself or let the AI assistant find suitable images.</p></template><template data-i="5"><div class="st" data-t="800,1000,900,1000,1100,800,1200,1100,2600"><div class="sx-card sx-wide"><div class="sx-h">Publish</div><div class="sx-opts"><span class="sx-opt" data-cur="1" data-sel="1" data-unsel="6">As a link</span><span class="sx-opt" data-cur="6" data-sel="6">As a SCORM package</span></div><div class="sx-row" data-on="2" data-off="6"><span>Password</span><span class="pt-tog" data-cur="2" data-sel="2"><i></i></span></div><div class="sx-row" data-on="2" data-off="6"><span>Access</span><span class="sx-pill">Group Apprentices 2026</span></div><div class="sx-link" data-on="3" data-off="6"><u>alphalearn.ai/k/cost-accounting-m3</u><span class="sx-btn" data-cur="4">Copy</span></div><div class="sx-ok" data-on="5" data-off="6">✓ Link copied</div><div class="sx-prog" data-on="7" data-off="8"><i></i><span>Building dynamic SCORM …</span></div><div class="sx-ok" data-on="8">✓ cost-accounting-module-3.zip ready · with live updates</div></div><span class="st-cur" aria-hidden="true"><svg viewBox="0 0 24 24" width="38" height="38"><path d="M5 3l14 8-6.2 1.6L10 19z" fill="#0a0a0f" stroke="#fff" stroke-width="1.4" stroke-linejoin="round"/></svg></span></div><h3>Publish your way</h3><p>As a link, with or without a password. As classic SCORM or as dynamic SCORM with live updates. Straight into your LMS.</p></template><template data-i="6"><div class="st" data-t="800,1100,1200,1100,1200,2800"><div class="sx-card sx-wide"><div class="sx-h">Export</div><div class="sx-opts"><span class="sx-opt" data-sel="0">As SCORM package</span><span class="sx-opt">As link</span></div><div class="sx-row" data-on="1"><span>AI agent</span><span class="sx-pill" data-cur="2">Cost accounting tutor</span></div><div class="sx-row" data-on="1"><span>Connect knowledge base</span><span class="pt-tog" data-cur="3" data-sel="3"><i></i></span></div><div class="sx-prog" data-on="4" data-off="5"><i></i><span>Linking course content …</span></div><div class="sx-ok" data-on="5">✓ Your AI agent now knows your new course</div></div><span class="st-cur" aria-hidden="true"><svg viewBox="0 0 24 24" width="38" height="38"><path d="M5 3l14 8-6.2 1.6L10 19z" fill="#0a0a0f" stroke="#fff" stroke-width="1.4" stroke-linejoin="round"/></svg></span></div><h3>Connect an AI agent and knowledge base</h3><p>Choose your AI agent when exporting and create a dynamic link to the knowledge base. It then knows everything about your new course.</p></template><template data-i="7"><video class="ft-vid" muted loop playsinline autoplay preload="auto" poster="/assets/produkte/creator-f0ed88fcf0.jpg" aria-label="Video: Generate Moodle courses"><source src="/assets/produkte/creator-99d4bbd446.mp4" type="video/mp4"></video><h3>Create Moodle courses</h3><p>Describe the course you need in the chat. The AI builds a complete Moodle course with learning objectives, sections, assignments and tests, and you place it in your Moodle instance with one click.</p></template><template data-i="8"><div class="st" data-t="800,1100,1300,700,700,700,1200,2600"><div class="sx-two"><div class="sx-card"><div class="sx-h">Create an exercise</div><div class="sx-opts"><span class="sx-opt" data-cur="1" data-sel="1">Multiple choice</span><span class="sx-opt">Free text</span><span class="sx-opt">Matching</span></div><div class="sx-prog" data-on="2"><i></i><span>AI is writing questions from your course …</span></div></div><div class="sx-card"><div class="sx-h">Exercise · Cost types</div><div class="sx-list"><span data-on="3">1. Which costs are fixed?</span><span data-on="4">2. Calculate the contribution margin</span><span data-on="5">3. Match: fixed or variable</span></div><span class="sx-btn" data-on="5" data-cur="6" style="margin:0 .8rem .4rem">Release</span><div class="sx-ok" data-on="7">✓ Released for practice mode</div></div></div><span class="st-cur" aria-hidden="true"><svg viewBox="0 0 24 24" width="38" height="38"><path d="M5 3l14 8-6.2 1.6L10 19z" fill="#0a0a0f" stroke="#fff" stroke-width="1.4" stroke-linejoin="round"/></svg></span></div><h3>Create exercises</h3><p>Create exercises with AI from your course content, such as multiple choice, free text or matching, and release them for practice mode.</p></template><template data-i="9"><div class="st" data-t="700,1300,900,1200,900,1300,2800"><div class="sx-two"><div class="sx-card sx-agent"><div class="sx-h">Your AI agent <small>e.g. Claude or ChatGPT</small></div><div class="sx-chat"><div class="s-msg s-me" data-on="1">Build a course on the price floor with a quiz in the Alphalearn Creator and publish it as a link.</div><div class="sx-tool" data-on="2">⚙ Alphalearn Creator connected (MCP)</div><div class="s-msg s-ai" data-on="3">Course created: 3 chapters, stock images chosen, quiz with 6 questions.</div><div class="s-msg s-ai" data-on="5">Here is the link for your learners: <u>alphalearn.ai/k/price-floor</u></div></div></div><div class="sx-card"><div class="sx-h">Creator</div><div class="sx-ext" data-on="3"><b>External change</b><small>New course “Price floor” · 3 chapters</small><span class="sx-btn" data-cur="4">Accept</span></div><div class="sx-list"><span data-on="4">1. Costs at a glance</span><span data-on="4">2. Calculate the price floor</span><span data-on="4">3. Quiz · 6 questions</span></div></div></div><span class="st-cur" aria-hidden="true"><svg viewBox="0 0 24 24" width="38" height="38"><path d="M5 3l14 8-6.2 1.6L10 19z" fill="#0a0a0f" stroke="#fff" stroke-width="1.4" stroke-linejoin="round"/></svg></span></div><h3>Control via MCP</h3><p>Use your own Claude or ChatGPT: with MCP you control the Creator straight from your AI agent. New drafts, images and course links appear right away, and you confirm changes to existing courses in the Portal.</p></template>
+        <div class="ft-tabs" role="tablist" aria-label="Features of the Creator"><button type="button" role="tab" id="ft-tab-0" aria-controls="ft-panel" aria-selected="true" class="ft-tab" data-i="0">Articulate Rise</button><button type="button" role="tab" id="ft-tab-1" aria-controls="ft-panel" aria-selected="false" class="ft-tab" data-i="1">Text documents</button><button type="button" role="tab" id="ft-tab-2" aria-controls="ft-panel" aria-selected="false" class="ft-tab" data-i="2">Generate with AI</button><button type="button" role="tab" id="ft-tab-3" aria-controls="ft-panel" aria-selected="false" class="ft-tab" data-i="3">Figma import</button><button type="button" role="tab" id="ft-tab-4" aria-controls="ft-panel" aria-selected="false" class="ft-tab" data-i="4">Over 7 million stock images</button><button type="button" role="tab" id="ft-tab-5" aria-controls="ft-panel" aria-selected="false" class="ft-tab" data-i="5">Publish your way</button><button type="button" role="tab" id="ft-tab-6" aria-controls="ft-panel" aria-selected="false" class="ft-tab" data-i="6">AI agent + knowledge base</button><button type="button" role="tab" id="ft-tab-7" aria-controls="ft-panel" aria-selected="false" class="ft-tab" data-i="7">Generate a Moodle course</button><button type="button" role="tab" id="ft-tab-8" aria-controls="ft-panel" aria-selected="false" class="ft-tab" data-i="8">Create exercises</button><button type="button" role="tab" id="ft-tab-9" aria-controls="ft-panel" aria-selected="false" class="ft-tab" data-i="9">Control via MCP</button></div>
+        <div class="ft-panel" id="ft-panel" role="tabpanel" aria-labelledby="ft-tab-0" aria-live="polite"><div class="rz" role="img" aria-label="Animation: an Articulate Rise course is dragged into the Creator, opened as a course, a heading is edited and a block is moved" data-h-old="Introduction" data-h-new="Cost types at a glance">
+<div class="rz-card"><div class="rz-head">Creator</div><div class="rz-body">
+<div class="rz-drop"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V4"/><path d="m7 9 5-5 5 5"/><path d="M4 15v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg><span>Drop course here</span></div>
+<i class="rz-shadow"></i>
+<div class="rz-course"><div class="rz-side"><div class="rz-sh"><b>Cost accounting</b><small>0% COMPLETE</small></div><div class="rz-ls"><span>Chapter 1</span><span>Chapter 2</span><span>Chapter 3</span></div></div>
+<div class="rz-main"><div class="rz-banner"><i></i><p>Understand your costs and make better decisions. Welcome to cost accounting.</p></div><div class="rz-blocks">
+<div class="rz-blk rz-a"><span class="rz-h">Introduction</span><p class="rz-p">In this chapter you learn which costs are fixed and which change with the production volume.</p></div>
+<div class="rz-blk rz-b"><div class="rz-box"><div><b>Learning objectives</b><p>Tell fixed and variable costs apart and calculate the contribution margin.</p><span class="rz-btn">START</span></div></div></div>
+</div></div></div>
+<canvas class="rz-px"></canvas>
+</div></div>
+<div class="rz-logo"><img class="rz-img" src="/assets/produkte/formats/articulate.png" alt="" width="192" height="192"><b>Articulate Rise</b><small>Course.zip</small></div>
+<span class="rz-cur" aria-hidden="true"><svg viewBox="0 0 24 24" width="46" height="46"><path d="M5 3l14 8-6.2 1.6L10 19z" fill="#0a0a0f" stroke="#fff" stroke-width="1.4" stroke-linejoin="round"/></svg></span>
+</div><h3>Articulate Rise</h3><p>Import SCORM packages from Rise and edit, extend, save and export them right in the Creator.</p></div>
+        <template data-i="0"><div class="rz" role="img" aria-label="Animation: an Articulate Rise course is dragged into the Creator, opened as a course, a heading is edited and a block is moved" data-h-old="Introduction" data-h-new="Cost types at a glance">
+<div class="rz-card"><div class="rz-head">Creator</div><div class="rz-body">
+<div class="rz-drop"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V4"/><path d="m7 9 5-5 5 5"/><path d="M4 15v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg><span>Drop course here</span></div>
+<i class="rz-shadow"></i>
+<div class="rz-course"><div class="rz-side"><div class="rz-sh"><b>Cost accounting</b><small>0% COMPLETE</small></div><div class="rz-ls"><span>Chapter 1</span><span>Chapter 2</span><span>Chapter 3</span></div></div>
+<div class="rz-main"><div class="rz-banner"><i></i><p>Understand your costs and make better decisions. Welcome to cost accounting.</p></div><div class="rz-blocks">
+<div class="rz-blk rz-a"><span class="rz-h">Introduction</span><p class="rz-p">In this chapter you learn which costs are fixed and which change with the production volume.</p></div>
+<div class="rz-blk rz-b"><div class="rz-box"><div><b>Learning objectives</b><p>Tell fixed and variable costs apart and calculate the contribution margin.</p><span class="rz-btn">START</span></div></div></div>
+</div></div></div>
+<canvas class="rz-px"></canvas>
+</div></div>
+<div class="rz-logo"><img class="rz-img" src="/assets/produkte/formats/articulate.png" alt="" width="192" height="192"><b>Articulate Rise</b><small>Course.zip</small></div>
+<span class="rz-cur" aria-hidden="true"><svg viewBox="0 0 24 24" width="46" height="46"><path d="M5 3l14 8-6.2 1.6L10 19z" fill="#0a0a0f" stroke="#fff" stroke-width="1.4" stroke-linejoin="round"/></svg></span>
+</div><h3>Articulate Rise</h3><p>Import SCORM packages from Rise and edit, extend, save and export them right in the Creator.</p></template><template data-i="1"><div class="dz" role="img" aria-label="Animation: PDF, Word, PowerPoint, Markdown and Articulate files are selected and dragged into the Creator, then the user chooses what to create">
+<div class="dz-card"><div class="dz-head">Creator</div><div class="dz-drop"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V4"/><path d="m7 9 5-5 5 5"/><path d="M4 15v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg><span>Drop files here</span></div></div>
+<div class="dz-icons"><div class="dz-ic"><img src="/assets/produkte/formats/pdf.png" alt="" width="192" height="192"><span>PDF</span></div><div class="dz-ic"><img src="/assets/produkte/formats/word.png" alt="" width="192" height="192"><span>Word</span></div><div class="dz-ic"><img src="/assets/produkte/formats/powerpoint.png" alt="" width="192" height="192"><span>PowerPoint</span></div><div class="dz-ic"><img src="/assets/produkte/formats/markdown.png" alt="" width="192" height="192"><span>Markdown</span></div><div class="dz-ic"><img src="/assets/produkte/formats/articulate.png" alt="" width="192" height="192"><span>Articulate</span></div></div>
+<div class="dz-mq"></div><div class="dz-n">5</div>
+<div class="dz-modal"><div class="dz-box"><b>What would you like to create?</b><small>5 files selected</small><div class="dz-opts"><div class="dz-opt"><i></i><strong>E-learning</strong><em>Interactive course with chapters</em></div><div class="dz-opt"><i></i><strong>Microlearning</strong><em>Short learning units</em></div><div class="dz-opt"><i></i><strong>Source</strong><em>Basis for AI-generated learning media</em></div></div></div></div>
+<span class="dz-cur" aria-hidden="true"><svg viewBox="0 0 24 24" width="46" height="46"><path d="M5 3l14 8-6.2 1.6L10 19z" fill="#0a0a0f" stroke="#fff" stroke-width="1.4" stroke-linejoin="round"/></svg></span>
+</div><h3>Text documents</h3><p>Upload PDF, Word, PowerPoint, Markdown or Articulate files, several at once if you like, and choose what to create: an e-learning course, microlearning or a source as the basis for AI-generated learning media.</p></template><template data-i="2"><div class="ag" role="img" aria-label="Animation: clicking Orbi opens the input field, the prompt “Create an e-learning course on fire safety” is typed and a new e-learning course appears" data-prompt="Create an e-learning course on fire safety">
+<div class="ag-cam">
+<div class="ag-card"><div class="ag-head">Creator</div><div class="ag-body">
+<div class="ag-empty"><i></i><span>No e-learning yet</span></div>
+<div class="ag-course"><div class="ag-side"><div class="ag-sh"><b>Fire safety at work</b><small>0% COMPLETE</small></div><div class="ag-ls"><span>How fires start</span><span>Fire extinguishers</span><span>In case of fire</span></div></div>
+<div class="ag-main"><div class="ag-banner"><i></i><p>Prevent fires and act correctly. Welcome to the fire safety course.</p></div><div class="ag-blocks">
+<div class="ag-blk"><span class="ag-h">How does a fire start?</span><p class="ag-p">A fire needs combustible material, oxygen and an ignition source. Remove one of them and the flame goes out.</p></div>
+<div class="ag-blk"><div class="ag-box"><div><b>Learning objectives</b><p>Recognise causes of fire, use extinguishers correctly and act safely in case of fire.</p><span class="ag-btn">START</span></div></div></div>
+</div></div></div>
+</div></div>
+<div class="ag-orbi"></div>
+<div class="ag-in"><span class="ag-txt" data-ph="Tell me what you need."></span><span class="ag-send"><svg class="s1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0"/><path d="M12 18v3"/></svg><svg class="s2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5"/><path d="m5 12 7-7 7 7"/></svg></span></div>
+</div>
+<span class="ag-cur" aria-hidden="true"><svg viewBox="0 0 24 24" width="46" height="46"><path d="M5 3l14 8-6.2 1.6L10 19z" fill="#0a0a0f" stroke="#fff" stroke-width="1.4" stroke-linejoin="round"/></svg></span>
+</div><h3>Generate with AI</h3><p>Build e-learning by hand or let the AI assistant generate new courses from a short text or from files.</p></template><template data-i="3"><div class="fg" role="img" aria-label="Animation: a frame is imported from Figma, appears in the Creator on the open canvas and elements are moved freely">
+<div class="fg-src"><img src="/assets/produkte/formats/figma.png" alt="" width="192" height="192">Figma</div>
+<div class="fg-card"><div class="fg-head">Creator <em>· Open canvas</em></div><div class="fg-cv">
+<div class="fg-btns"><span class="fg-b">Apply brand template</span><span class="fg-b main">Import frame</span></div>
+<div class="fg-art"><div class="fg-frame"></div><span class="fg-el fg-kick">Fire safety · Chapter 2</span><span class="fg-el fg-t">Classes of fire at a glance</span><span class="fg-el fg-img"></span>
+<span class="fg-el fg-chip fg-c1">A · Solids</span><span class="fg-el fg-chip fg-c2">B · Liquids</span><span class="fg-el fg-chip fg-c3">C · Gases</span></div>
+</div></div>
+<span class="fg-cur" aria-hidden="true"><svg viewBox="0 0 24 24" width="46" height="46"><path d="M5 3l14 8-6.2 1.6L10 19z" fill="#0a0a0f" stroke="#fff" stroke-width="1.4" stroke-linejoin="round"/></svg></span>
+</div><h3>Figma import</h3><p>Apply brand templates from Figma to your entire e-learning course or import individual frames through the native integration. On the open canvas you then move the elements freely.</p></template><template data-i="4"><div class="st" data-t="800,1300,900,1100,900,2800"><div class="sx-card sx-wide"><div class="sx-h">Choose image <span class="sx-search" data-on="1">Office calculation</span></div><div class="sx-grid" data-on="2"><i class="g1"></i><i class="g2"></i><i class="g3" data-cur="3"></i><i class="g4"></i><i class="g5"></i><i class="g6"></i></div><div class="sx-credit" data-on="4"><i class="g3"></i><div><b>Image added</b><small>Author and licence are saved with the image and shown in the course.</small></div></div></div><span class="st-cur" aria-hidden="true"><svg viewBox="0 0 24 24" width="38" height="38"><path d="M5 3l14 8-6.2 1.6L10 19z" fill="#0a0a0f" stroke="#fff" stroke-width="1.4" stroke-linejoin="round"/></svg></span></div><h3>Over 7 million stock images</h3><p>Extensive stock libraries with automatic image credits in your e-learning. Search yourself or let the AI assistant find suitable images.</p></template><template data-i="5"><div class="pb" role="img" aria-label="Animation: clicking Publish, choosing “As a link” in the dialog, then the option “With password”">
+<div class="pb-card"><div class="pb-head">Creator <em>· Fire safety at work</em><span class="pb-pub">Publish</span></div><div class="pb-body">
+<div class="pb-course"><div class="pb-side"><div class="pb-sh"><b>Fire safety at work</b><small>0% COMPLETE</small></div><div class="pb-ls"><span>How fires start</span><span>Fire extinguishers</span><span>In case of fire</span></div></div>
+<div class="pb-main"><div class="pb-banner"><i></i><p>Prevent fires and act correctly. Welcome to the fire safety course.</p></div><div class="pb-blocks"><div class="pb-blk"><span class="pb-h">How does a fire start?</span><p class="pb-p">A fire needs combustible material, oxygen and an ignition source.</p></div></div></div></div>
+</div></div>
+<div class="pb-modal"><div class="pb-box"><b>Publish</b>
+<div class="pb-two"><div class="pb-opt"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M10 9h1M10 12h1M10 15h1"/></svg></i><span><strong>As a SCORM package</strong><small>For any LMS, classic or dynamic</small></span></div><div class="pb-opt pb-link"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg></i><span><strong>As a link</strong><small>Share via URL</small></span></div></div>
+<div class="pb-more"><div><div class="pb-rows"><div class="pb-row"><u></u><strong>With password</strong><small>Access only with a password</small></div><div class="pb-row"><u></u><strong>LMS only</strong><small>Only accessible from your LMS</small></div><div class="pb-row"><u></u><strong>Open to everyone</strong><small>Anyone with the link</small></div></div><div class="pb-pw"><div><span>Password &nbsp;••••••••<em>✓</em></span></div></div></div></div>
+</div></div>
+<span class="pb-cur" aria-hidden="true"><svg viewBox="0 0 24 24" width="46" height="46"><path d="M5 3l14 8-6.2 1.6L10 19z" fill="#0a0a0f" stroke="#fff" stroke-width="1.4" stroke-linejoin="round"/></svg></span>
+</div><h3>Publish your way</h3><p>As a link, with or without a password. As classic SCORM or as dynamic SCORM with live updates. Straight into your LMS.</p></template><template data-i="6"><div class="st" data-t="800,1000,1100,1300,700,1100,1200,2800"><div class="sx-card sx-wide sx-ov"><div class="sx-h">Export</div><div class="sx-opts"><span class="sx-opt" data-sel="0">As SCORM package</span><span class="sx-opt">As link</span></div><div class="sx-row" data-on="1"><span>AI agent</span><span class="sx-dd"><span class="sx-pill" data-cur="2"><b data-on="0" data-off="4">Choose agent</b><b data-on="4">Cost accounting tutor</b> ▾</span><span class="sx-menu" data-on="3" data-off="4"><i>Fire safety tutor</i><i class="hl" data-cur="3">Cost accounting tutor</i><i>Support agent</i></span></span></div><div class="sx-row" data-on="1"><span>Connect knowledge base</span><span class="pt-tog" data-cur="5" data-sel="5"><i></i></span></div><div class="sx-prog" data-on="6" data-off="7"><i></i><span>Linking course content …</span></div><div class="sx-ok" data-on="7">✓ Your AI agent now knows your new course</div></div><span class="st-cur" aria-hidden="true"><svg viewBox="0 0 24 24" width="38" height="38"><path d="M5 3l14 8-6.2 1.6L10 19z" fill="#0a0a0f" stroke="#fff" stroke-width="1.4" stroke-linejoin="round"/></svg></span></div><h3>AI agent + knowledge base</h3><p>Choose your AI agent when exporting and create a dynamic link to the knowledge base. It then knows everything about your new course.</p></template><template data-i="7"><div class="st mo" role="img" aria-label="Animation: a Moodle course on fire safety is generated, sections and activities appear, then it is placed in Moodle with one click" data-t="700,1300,1100,900,500,500,500,500,500,900,1300,900,1800,1400"><div class="mo-cam" data-sel="10" data-unsel="13"><div class="mo-win"><div class="mo-nav"><b></b><span></span><span></span><span></span><i></i></div><div class="mo-body"><div class="mo-idx"><span class="on"></span><span></span><span></span><span></span><span></span><span></span></div><div class="mo-main"><div class="mo-title" data-on="3">Fire safety at work</div><div class="mo-tabs" data-on="3"><span></span><span></span><span></span><span></span></div><div class="mo-sec" data-on="3"><b>Section 1 · How fires start</b><div class="mo-act c-pg" data-on="4"><i></i>Page: The fire triangle<em></em></div><div class="mo-act c-vd" data-on="5"><i></i>Video: Classes of fire<em></em></div><div class="mo-act c-qz" data-on="6"><i></i>Quiz: Causes of fire<em></em></div></div><div class="mo-sec" data-on="7"><b>Section 2 · Fire extinguishers</b><div class="mo-act c-as" data-on="7"><i></i>Assignment: Extinguisher check<em></em></div><div class="mo-act c-fo" data-on="8"><i></i>Forum: Questions on fire safety<em></em></div></div><div class="mo-foot"><span class="mo-ok" data-on="12">✓ Placed in Moodle</span><span class="mo-place" data-on="9" data-cur="11">Place in Moodle</span></div></div></div></div><div class="mo-chat"><div class="mo-bub" data-on="1" data-off="3" data-sel="2">Create a Moodle course on fire safety with an exercise.</div></div></div><span class="st-cur" aria-hidden="true"><svg viewBox="0 0 24 24" width="46" height="46"><path d="M5 3l14 8-6.2 1.6L10 19z" fill="#0a0a0f" stroke="#fff" stroke-width="1.4" stroke-linejoin="round"/></svg></span></div><h3>Generate a Moodle course</h3><p>Describe the course you need in the chat. The AI builds a complete Moodle course with learning objectives, sections, assignments and tests, and you place it in your Moodle instance with one click.</p></template><template data-i="8"><div class="st ue" role="img" aria-label="Animation: in the Creator, “Create exercise · With AI” is chosen, an exercise set appears and is then released for the AI tutor" data-t="700,1100,1100,3000,800,1300,900,1700,1300"><div class="ue-cam" data-sel="5" data-unsel="8"><div class="ue-win"><div class="ue-head">Creator <em>· Create exercise · Fire safety at work</em></div><div class="ue-body"><div class="ue-opts" data-on="1" data-off="3"><div class="ue-opt" data-cur="2" data-sel="2"><i>✦</i><strong>With AI</strong><small>Generate from your course</small></div><div class="ue-opt"><i>✎</i><strong>By hand</strong><small>Write questions yourself</small></div><div class="ue-opt"><i>▤</i><strong>From a source</strong><small>Create from a document</small></div></div><div class="ue-set" data-on="3" data-gen="3"><div class="ue-ex"><span>Multiple choice</span><b>Which three factors does a fire need?</b><p><i></i><i></i><i></i></p></div><div class="ue-ex"><span>Matching</span><b>Match the fire classes A to D.</b><p><i></i><i></i><i></i></p></div><div class="ue-ex"><span>Fill in the blanks</span><b>Using a fire extinguisher correctly</b><p><i></i><i></i><i></i></p></div><div class="ue-ex"><span>Free text</span><b>How do you act in case of fire?</b><p><i></i><i></i><i></i></p></div></div><div class="ue-foot"><span class="ue-ok" data-on="7">✓ Released for the AI tutor</span><span class="ue-btn" data-on="4" data-cur="6">Release for AI tutor</span></div></div></div></div><span class="st-cur" aria-hidden="true"><svg viewBox="0 0 24 24" width="46" height="46"><path d="M5 3l14 8-6.2 1.6L10 19z" fill="#0a0a0f" stroke="#fff" stroke-width="1.4" stroke-linejoin="round"/></svg></span></div><h3>Create exercises</h3><p>Create exercises with AI, by hand or from a source, such as multiple choice, matching, fill in the blanks or free text, and release them for your AI tutor.</p></template><template data-i="9"><div class="mc" role="img" aria-label="Animation: Claude connects to the Creator via MCP, data flows back and forth and the e-learning course changes" data-t1="Fire safety in brief" data-t0="Fire safety">
+<svg class="mc-svg" aria-hidden="true"><defs><linearGradient id="mcG" x1="0" x2="1"><stop offset="0" stop-color="#d97757"/><stop offset=".5" stop-color="#B47FFF"/><stop offset="1" stop-color="#3B82F6"/></linearGradient>
+<filter id="mcGlow" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><g class="mc-paths"></g><g class="mc-dots"></g></svg>
+<div class="mc-l"><div class="mc-h">MCP</div><div class="mc-cl"><div class="mc-c mc-claude"><span class="mc-ic"><img src="/assets/produkte/logos/anthropic.svg" alt="" width="24" height="24"></span>Claude</div><div class="mc-c"><span class="mc-ic"><img src="/assets/produkte/logos/openai.svg" alt="" width="24" height="24"></span>ChatGPT</div></div></div>
+<div class="mc-r"><div class="mc-h">Creator<span class="mc-badge">via MCP · Claude</span></div><div class="mc-cv"><div class="mc-ban"><span class="mc-tt">Fire safety</span></div>
+<div class="mc-blocks"><div class="mc-b"><b>Chapter 1 · How fires start</b><i></i></div><div class="mc-b"><b>Chapter 2 · Fire extinguishers</b><i></i></div><div class="mc-b"><b>Chapter 3 · In case of fire</b><i></i></div><div class="mc-b mc-new"><b>New: Quiz · 5 questions</b><i></i></div></div></div></div>
+<span class="mc-cur" aria-hidden="true"><svg viewBox="0 0 24 24" width="46" height="46"><path d="M5 3l14 8-6.2 1.6L10 19z" fill="#0a0a0f" stroke="#fff" stroke-width="1.4" stroke-linejoin="round"/></svg></span>
+</div><h3>Control via MCP</h3><p>Use your own Claude or ChatGPT: with MCP you control the Creator straight from your AI agent. New drafts, images and course links appear right away, and you confirm changes to existing courses in the Portal.</p></template>
       </div>
       <div class="tile">
         <p class="tile-text">See where your learners get stuck, with Analytics.</p>
@@ -1420,7 +1861,7 @@ SIM.start(document.querySelector('#ft-panel .sim'));
 function sel(i){var tpl=document.querySelector('.ft template[data-i="'+i+'"]');if(!tpl)return;
 tabs.forEach(function(b){var on=+b.dataset.i===i;b.setAttribute('aria-selected',on);b.tabIndex=on?0:-1;});
 panel.innerHTML='';panel.appendChild(tpl.content.cloneNode(true));panel.setAttribute('aria-labelledby','ft-tab-'+i);
-panel.classList.remove('swap');void panel.offsetWidth;panel.classList.add('swap');if(window.SIM){SIM.start(panel.querySelector('.sim'));}if(window.VOICE){VOICE.start(panel.querySelector('.voice'));}if(window.LH){LH.start(panel.querySelector('.lh'));}if(window.LPZ){LPZ.start(panel.querySelector('.lpz'));}if(window.HW){HW.start(panel.querySelector('.hw'));}if(window.STEP){STEP.start(panel.querySelector('.st'),'panel');}}
+panel.classList.remove('swap');void panel.offsetWidth;panel.classList.add('swap');if(window.SIM){SIM.start(panel.querySelector('.sim'));}if(window.VOICE){VOICE.start(panel.querySelector('.voice'));}if(window.LH){LH.start(panel.querySelector('.lh'));}if(window.LPZ){LPZ.start(panel.querySelector('.lpz'));}if(window.HW){HW.start(panel.querySelector('.hw'));}if(window.STEP){STEP.start(panel.querySelector('.st'),'panel');}if(window.RISE){RISE.start(panel.querySelector('.rz'));}if(window.DOCS){DOCS.start(panel.querySelector('.dz'));}if(window.AIGEN){AIGEN.start(panel.querySelector('.ag'));}if(window.PUBX){PUBX.start(panel.querySelector('.pb'));}if(window.MCPX){MCPX.start(panel.querySelector('.mc'));}if(window.FIGX){FIGX.start(panel.querySelector('.fg'));}}
 tabs.forEach(function(b){b.tabIndex=b.dataset.i==='0'?0:-1;b.addEventListener('click',function(){sel(+b.dataset.i)});
 b.addEventListener('keydown',function(e){var d=e.key==='ArrowDown'||e.key==='ArrowRight'?1:e.key==='ArrowUp'||e.key==='ArrowLeft'?-1:0;if(!d)return;e.preventDefault();var n=(+b.dataset.i+d+tabs.length)%tabs.length;sel(n);tabs[n].focus();});});})();
 </script>
@@ -3408,6 +3849,383 @@ window.STEP = (function(){
   STEP.start(document.querySelector('#ft-panel .st'), 'panel');
 })();
 
+</script>
+<script>
+/* RISE: Import-Animation für den Creator-Reiter „Articulate Rise“ */
+window.RISE = (function(){
+  var token = 0, reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var COLORS = ['#3B82F6','#B47FFF','#FF7EAF','#FFAF85','#5b6dff','#8e84ff','#4ea8f5'];
+  function rel(root, el){ var r = root.getBoundingClientRect(), b = el.getBoundingClientRect(); return {x: b.left - r.left, y: b.top - r.top, w: b.width, h: b.height, cx: b.left - r.left + b.width/2, cy: b.top - r.top + b.height/2}; }
+  function ease(t){ return t < .5 ? 4*t*t*t : 1 - Math.pow(-2*t + 2, 3)/2; }
+  function run(root, my){
+    var q = function(s){ return root.querySelector(s); };
+    var logo = q('.rz-logo'), card = q('.rz-card'), drop = q('.rz-drop'), sh = q('.rz-shadow'), course = q('.rz-course'),
+        cv = q('.rz-px'), cur = q('.rz-cur'), body = q('.rz-body'), h = q('.rz-h'), A = q('.rz-a'), B = q('.rz-b');
+    var hOld = root.dataset.hOld, hNew = root.dataset.hNew;
+    function alive(){ return token === my && document.body.contains(root); }
+    function wait(ms){ return new Promise(function(res, rej){ setTimeout(function(){ alive() ? res() : rej('stop'); }, ms); }); }
+    function tween(ms, fn){ return new Promise(function(res, rej){ var t0 = performance.now(); (function f(now){ if (!alive()) return rej('stop'); var t = Math.min(1, (now - t0)/ms); fn(t); t < 1 ? requestAnimationFrame(f) : res(); })(t0); }); }
+    var cx = 0, cy = 0;
+    function setCur(x, y){ cx = x; cy = y; cur.style.transform = 'translate(' + (x - 6) + 'px,' + (y - 4) + 'px)'; }
+    function moveCur(x, y, ms){ var x0 = cx, y0 = cy; return tween(ms, function(t){ var e = ease(t); setCur(x0 + (x - x0)*e, y0 + (y - y0)*e); }); }
+    async function press(){ cur.classList.add('press'); await wait(140); cur.classList.remove('press'); }
+    function reset(){
+      logo.style.transition = 'none'; logo.style.transform = ''; logo.style.opacity = 1; logo.style.visibility = ''; card.style.transform = ''; card.style.transformOrigin = '';
+      sh.style.opacity = 0; drop.style.opacity = 1; drop.classList.remove('hot'); course.style.opacity = 0;
+      A.style.transform = ''; B.style.transform = ''; B.classList.remove('lift'); h.textContent = hOld; h.classList.remove('sel');
+      var c = h.parentNode.querySelector('.rz-caret'); if (c) c.remove();
+      cv.getContext('2d').clearRect(0, 0, cv.width, cv.height); cur.style.opacity = 0;
+    }
+    function finalState(){ reset(); logo.style.visibility = 'hidden'; drop.style.opacity = 0; course.style.opacity = 1; }
+    if (reduce) { finalState(); return Promise.resolve(); }
+    async function pixels(ox, oy){
+      var W = body.clientWidth, H = body.clientHeight, dpr = window.devicePixelRatio || 1;
+      cv.width = W * dpr; cv.height = H * dpr; var g = cv.getContext('2d'); g.setTransform(dpr, 0, 0, dpr, 0, 0);
+      var s = Math.max(9, Math.round(W / 42)), cells = [];
+      for (var y = 0; y < H; y += s) for (var x = 0; x < W; x += s) { var d = Math.hypot(x - ox, y - oy); cells.push({x: x, y: y, d: d, c: COLORS[(Math.random()*COLORS.length)|0], k: Math.random()}); }
+      var maxD = Math.max.apply(null, cells.map(function(c){ return c.d; })) || 1;
+      await tween(900, function(t){ g.clearRect(0, 0, W, H); cells.forEach(function(c){ var p = Math.max(0, Math.min(1, (t*1.35 - c.d/maxD*.35) / .65)); if (p <= 0) return; var e = ease(p); var x = ox + (c.x - ox)*e, y = oy + (c.y - oy)*e; g.globalAlpha = .9; g.fillStyle = c.c; g.fillRect(x, y, s - 1, s - 1); }); });
+      drop.style.opacity = 0; course.style.opacity = 1;
+      await tween(900, function(t){ g.clearRect(0, 0, W, H); cells.forEach(function(c){ if (c.k < t) return; g.globalAlpha = .9 * (1 - Math.max(0, t - c.k*.6)); g.fillStyle = c.c; g.fillRect(c.x, c.y, s - 1, s - 1); }); });
+      g.clearRect(0, 0, W, H);
+    }
+    return (async function(){
+      while (true) {
+        reset(); await wait(500);
+        var L = rel(root, logo), D = rel(root, drop), Bd = rel(root, body);
+        setCur(root.clientWidth*.9, root.clientHeight*.92); cur.style.opacity = 1;
+        await moveCur(L.cx, L.cy - 10, 900); await press();
+        // Anheben und ziehen
+        var tx = D.cx - L.cx, ty = D.cy - L.cy, gx = L.cx, gy = L.cy - 10;
+        await tween(1300, function(t){ var e = ease(t); var lift = 1 + .18*Math.sin(Math.PI*Math.min(1, t*1.1)) ; logo.style.transform = 'translate(' + tx*e + 'px,' + ty*e + 'px) scale(' + (1 + .15*Math.min(1, t*3)) + ')'; setCur(gx + tx*e, gy + ty*e);
+          var over = e > .55; drop.classList.toggle('hot', over);
+          if (over) { var p = (e - .55)/.45; sh.style.left = (D.cx - Bd.x) + 'px'; sh.style.top = (D.cy - Bd.y + 34) + 'px'; sh.style.opacity = .08 + .1*p; sh.style.filter = 'blur(' + (16 - 6*p) + 'px)'; sh.style.transform = 'scale(' + (1.9 - .4*p) + ')'; } });
+        // Landen: kleiner werden, Schatten dunkler, kleiner, schärfer
+        await tween(650, function(t){ var e = t*t; logo.style.transform = 'translate(' + tx + 'px,' + ty + 'px) scale(' + (1.15 - .4*e) + ')'; sh.style.opacity = .18 + .32*e; sh.style.filter = 'blur(' + (10 - 8*e) + 'px)'; sh.style.transform = 'scale(' + (1.5 - .75*e) + ')'; });
+        card.classList.remove('wob'); void card.offsetWidth; card.classList.add('wob');
+        await wait(380);
+        // Pixel-Effekt: Kachel löst sich auf, daraus entsteht der Kurs
+        logo.style.visibility = 'hidden'; sh.style.opacity = 0; drop.classList.remove('hot');
+        cur.style.opacity = 0;
+        // Generativer Effekt (transitions.dev, Alphabees-Patch): Kurs erst in den Endzustand, dann zeichnen
+        drop.style.opacity = 0; course.style.opacity = 1;
+        if (window.GENFX) { try { var run = GENFX.generate(course, { mode: 'skeleton', parent: root, duration: 2400 }); if (run && run.finished) await Promise.race([run.finished, wait(3200)]); else await wait(2400); } catch (e) { await wait(400); } }
+        else { await wait(400); }
+        await wait(1100);
+        // Reinzoomen auf den Kurs (Marcel, 02.12.)
+        var Cc = rel(root, card), H0 = rel(root, h), S = 1.6;
+        card.classList.remove('wob'); card.style.transformOrigin = (H0.cx - Cc.x + H0.w*.6) + 'px ' + (H0.y - Cc.y) + 'px';
+        await tween(1100, function(t){ card.style.transform = 'scale(' + (1 + (S - 1)*ease(t)) + ')'; });
+        await wait(250);
+        // Überschrift markieren und ändern
+        var H = rel(root, h); setCur(root.clientWidth*.9, root.clientHeight*.4); cur.style.opacity = 1;
+        await moveCur(H.x + H.w - 4, H.cy, 900); await press(); await wait(90); await press();
+        h.classList.add('sel'); await wait(650);
+        h.classList.remove('sel'); h.textContent = ''; var caret = document.createElement('span'); caret.className = 'rz-caret'; h.after(caret);
+        for (var i = 1; i <= hNew.length; i++) { h.textContent = hNew.slice(0, i); await wait(55); }
+        await wait(700); caret.remove();
+        // Block verschieben: Lernziele nach oben
+        var Ra = rel(root, A), Rb = rel(root, B), gap = Rb.y - (Ra.y + Ra.h);
+        await moveCur(Rb.cx, Rb.y + 14, 800); await press(); B.classList.add('lift');
+        var up = Rb.y - Ra.y, down = Rb.h + gap, c0x = cx, c0y = cy;
+        await tween(1100, function(t){ var e = ease(t); B.style.transform = 'translateY(' + (-up/S*e) + 'px) scale(' + (1 + .02*Math.sin(Math.PI*t)) + ')'; A.style.transform = 'translateY(' + down/S*ease(Math.max(0, (t - .25)/.75)) + 'px)'; setCur(c0x, c0y - up*e); });
+        B.classList.remove('lift'); await press(); await wait(300);
+        await moveCur(root.clientWidth*.93, root.clientHeight*.95, 800); cur.style.opacity = 0;
+        await tween(1000, function(t){ card.style.transform = 'scale(' + (S - (S - 1)*ease(t)) + ')'; }); card.style.transform = '';
+        await wait(2600);
+        course.style.transition = 'opacity .5s'; course.style.opacity = 0; await wait(550); course.style.transition = '';
+      }
+    })();
+  }
+  return { start: function(root){ token++; var my = token; if (root) run(root, my).catch(function(){}); } };
+})();
+RISE.start(document.querySelector('#ft-panel .rz'));
+</script>
+<script>
+/* DOCS: Text-Dokumente markieren, in den Creator ziehen, Ausgabe wählen */
+window.DOCS = (function(){
+  var token = 0, reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function rel(root, el){ var r = root.getBoundingClientRect(), b = el.getBoundingClientRect(); return {x: b.left - r.left, y: b.top - r.top, w: b.width, h: b.height, cx: b.left - r.left + b.width/2, cy: b.top - r.top + b.height/2}; }
+  function ease(t){ return t < .5 ? 4*t*t*t : 1 - Math.pow(-2*t + 2, 3)/2; }
+  function run(root, my){
+    var q = function(s){ return root.querySelector(s); };
+    var ics = [].slice.call(root.querySelectorAll('.dz-ic')), drop = q('.dz-drop'), mq = q('.dz-mq'), n = q('.dz-n'), modal = q('.dz-modal'), opts = [].slice.call(root.querySelectorAll('.dz-opt')), cur = q('.dz-cur');
+    function alive(){ return token === my && document.body.contains(root); }
+    function wait(ms){ return new Promise(function(res, rej){ setTimeout(function(){ alive() ? res() : rej('stop'); }, ms); }); }
+    function tween(ms, fn){ return new Promise(function(res, rej){ var t0 = performance.now(); (function f(now){ if (!alive()) return rej('stop'); var t = Math.min(1, (now - t0)/ms); fn(t); t < 1 ? requestAnimationFrame(f) : res(); })(t0); }); }
+    var cx = 0, cy = 0;
+    function setCur(x, y){ cx = x; cy = y; cur.style.transform = 'translate(' + (x - 6) + 'px,' + (y - 4) + 'px)'; }
+    function moveCur(x, y, ms){ var x0 = cx, y0 = cy; return tween(ms, function(t){ var e = ease(t); setCur(x0 + (x - x0)*e, y0 + (y - y0)*e); }); }
+    async function press(el){ cur.classList.add('press'); if (el) el.classList.add('press'); await wait(150); cur.classList.remove('press'); if (el) el.classList.remove('press'); }
+    function reset(){
+      ics.forEach(function(e){ e.style.transform = ''; e.style.opacity = 1; e.classList.remove('sel'); });
+      mq.style.opacity = 0; n.style.opacity = 0; drop.classList.remove('hot', 'pulse'); modal.classList.remove('on'); opts.forEach(function(o){ o.classList.remove('sel'); }); cur.style.opacity = 0;
+    }
+    if (reduce) { reset(); return Promise.resolve(); }
+    return (async function(){
+      while (true) {
+        reset(); await wait(600);
+        var first = rel(root, ics[0]), last = rel(root, ics[ics.length - 1]);
+        var x0 = first.x - 16, y0 = first.y - 14, x1 = last.x + last.w + 16, y1 = last.y + last.h + 12;
+        setCur(root.clientWidth*.92, root.clientHeight*.96); cur.style.opacity = 1;
+        await moveCur(x0, y0, 900); await press();
+        // Auswahlrahmen aufziehen
+        mq.style.opacity = 1;
+        var C = ics.map(function(e){ return rel(root, e); });
+        await tween(1300, function(t){ var e = ease(t), x = x0 + (x1 - x0)*e, y = y0 + (y1 - y0)*e;
+          mq.style.left = x0 + 'px'; mq.style.top = y0 + 'px'; mq.style.width = (x - x0) + 'px'; mq.style.height = (y - y0) + 'px'; setCur(x, y);
+          ics.forEach(function(el, i){ el.classList.toggle('sel', C[i].cx < x && C[i].cy < y); }); });
+        await wait(250); mq.style.opacity = 0;
+        // Alle greifen und in das Upload-Feld ziehen
+        var g = C[2]; await moveCur(g.cx, g.cy - 6, 700); await press();
+        var D = rel(root, drop), tx = D.cx, ty = D.y + D.h*.42;
+        n.style.left = (g.cx + 18) + 'px'; n.style.top = (g.cy - 30) + 'px';
+        await tween(1400, function(t){ var e = ease(t);
+          ics.forEach(function(el, i){ var c = C[i], k = Math.min(1, e*1.15 - i*.03); k = Math.max(0, k); var ox = (i - 2)*10*(1 - .4*e), dx = (tx + ox - c.cx)*k, dy = (ty + (i - 2)*3 - c.cy)*k; el.style.transform = 'translate(' + dx + 'px,' + dy + 'px) scale(' + (1 - .3*k) + ') rotate(' + ((i - 2)*4*k) + 'deg)'; });
+          setCur(g.cx + (tx - g.cx)*e, g.cy - 6 + (ty - g.cy)*e); n.style.opacity = Math.min(1, t*3); n.style.transform = 'translate(' + (tx - g.cx)*e + 'px,' + (ty - g.cy)*e + 'px)';
+          drop.classList.toggle('hot', e > .6); });
+        // Ablegen
+        await press();
+        await tween(450, function(t){ ics.forEach(function(el, i){ var c = C[i], ox = (i - 2)*6; el.style.opacity = 1 - t; el.style.transform = 'translate(' + (tx + ox - c.cx) + 'px,' + (ty - c.cy) + 'px) scale(' + (.7 - .4*t) + ')'; }); n.style.opacity = 1 - t; });
+        drop.classList.remove('hot'); drop.classList.remove('pulse'); void drop.offsetWidth; drop.classList.add('pulse');
+        await wait(500);
+        // Modal: Was soll entstehen?
+        modal.classList.add('on'); await wait(900);
+        var O = rel(root, opts[0]); await moveCur(O.cx, O.cy, 800); await press(opts[0]); opts[0].classList.add('sel');
+        await wait(2600);
+        modal.classList.remove('on'); cur.style.opacity = 0; await wait(500);
+      }
+    })();
+  }
+  return { start: function(root){ token++; var my = token; if (root) run(root, my).catch(function(){}); } };
+})();
+DOCS.start(document.querySelector('#ft-panel .dz'));
+</script>
+<script>
+/* AIGEN: Mit KI generieren (Orbi, Liquid-Eingabe, Zoom, generativer Effekt) */
+window.AIGEN = (function(){
+  var token = 0, reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function rel(root, el){ var r = root.getBoundingClientRect(), b = el.getBoundingClientRect(); return {x: b.left - r.left, y: b.top - r.top, w: b.width, h: b.height, cx: b.left - r.left + b.width/2, cy: b.top - r.top + b.height/2}; }
+  function ease(t){ return t < .5 ? 4*t*t*t : 1 - Math.pow(-2*t + 2, 3)/2; }
+  function run(root, my){
+    var q = function(s){ return root.querySelector(s); };
+    var cam = q('.ag-cam'), orbi = q('.ag-orbi'), inp = q('.ag-in'), txt = q('.ag-txt'), send = q('.ag-send'), course = q('.ag-course'), empty = q('.ag-empty'), cur = q('.ag-cur');
+    var prompt = root.dataset.prompt;
+    if (!orbi.firstChild && window.ORBI) { try { orbi.appendChild(ORBI.createOrbi({ type: 'tutor', gaze: 'center' }).root); } catch (e) {} }
+    function alive(){ return token === my && document.body.contains(root); }
+    function wait(ms){ return new Promise(function(res, rej){ setTimeout(function(){ alive() ? res() : rej('stop'); }, ms); }); }
+    function tween(ms, fn){ return new Promise(function(res, rej){ var t0 = performance.now(); (function f(now){ if (!alive()) return rej('stop'); var t = Math.min(1, (now - t0)/ms); fn(t); t < 1 ? requestAnimationFrame(f) : res(); })(t0); }); }
+    var cx = 0, cy = 0;
+    function setCur(x, y){ cx = x; cy = y; cur.style.transform = 'translate(' + (x - 6) + 'px,' + (y - 4) + 'px)'; }
+    function moveCur(x, y, ms){ var x0 = cx, y0 = cy; return tween(ms, function(t){ var e = ease(t); setCur(x0 + (x - x0)*e, y0 + (y - y0)*e); }); }
+    async function press(el){ cur.classList.add('press'); if (el) el.classList.add('press'); await wait(150); cur.classList.remove('press'); if (el) el.classList.remove('press'); }
+    function full(){ return Math.min(root.clientWidth*.72, root.clientWidth - (rel(root, orbi).x + rel(root, orbi).w + 40)); }
+    function reset(){ cam.style.transform = ''; cam.style.transformOrigin = ''; inp.style.width = '0px'; inp.style.opacity = 0; txt.textContent = ''; send.classList.remove('go'); course.style.transition = ''; course.style.opacity = 0; empty.style.opacity = 1; cur.style.opacity = 0; var c = inp.querySelector('.ag-caret'); if (c) c.remove(); }
+    if (reduce) { reset(); empty.style.opacity = 0; course.style.opacity = 1; inp.style.opacity = 1; inp.style.width = full() + 'px'; txt.textContent = prompt; return Promise.resolve(); }
+    return (async function(){
+      await (document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve());
+      while (true) {
+        reset(); await wait(600);
+        var O = rel(root, orbi);
+        setCur(root.clientWidth*.6, root.clientHeight*.55); cur.style.opacity = 1;
+        await moveCur(O.cx + 6, O.cy + 4, 900); await press(orbi);
+        // Liquid-Eingabefeld öffnet sich
+        var W = full(); inp.style.opacity = 1;
+        await tween(650, function(t){ var e = 1 - Math.pow(1 - t, 3); inp.style.width = (W*e) + 'px'; });
+        await wait(250);
+        // Reinzoomen ins Schreibfeld
+        var I = rel(root, inp), S = 1.7, px = I.x + I.w*.42, py = I.cy;
+        var TX = root.clientWidth/2 - S*px, TY = root.clientHeight/2 - S*py;
+        cam.style.transformOrigin = '0 0'; cur.style.opacity = 0;
+        function camAt(e){ var s = 1 + (S - 1)*e; cam.style.transform = 'translate(' + (TX*e) + 'px,' + (TY*e) + 'px) scale(' + s + ')'; }
+        await tween(900, function(t){ camAt(ease(t)); });
+        // Prompt tippen
+        var caret = document.createElement('span'); caret.className = 'ag-caret'; txt.after(caret);
+        for (var i = 1; i <= prompt.length; i++) { txt.textContent = prompt.slice(0, i); if (i === 1) send.classList.add('go'); await wait(48); }
+        caret.remove(); await wait(350);
+        var Sd = rel(root, send); setCur(Sd.cx + 40, Sd.cy + 40); cur.style.opacity = 1;
+        await moveCur(Sd.cx + 2, Sd.cy + 2, 500); await press(send); await wait(200); cur.style.opacity = 0;
+        // Zurückzoomen, Eingabe schließt
+        await tween(900, function(t){ var e = ease(t); camAt(1 - e); inp.style.opacity = 1 - e; });
+        cam.style.transform = '';
+        // Neues E-Learning entsteht (generativer Effekt): erst Endzustand, dann zeichnen
+        empty.style.opacity = 0; course.style.opacity = 1;
+        if (window.GENFX) { try { var r = GENFX.generate(course, { mode: 'skeleton', parent: root, duration: 2600 }); if (r && r.finished) await Promise.race([r.finished, wait(3400)]); else await wait(2600); } catch (e) { await wait(400); } }
+        await wait(3000);
+        course.style.transition = 'opacity .5s'; course.style.opacity = 0; await wait(550);
+      }
+    })();
+  }
+  return { start: function(root){ token++; var my = token; if (root) run(root, my).catch(function(){}); } };
+})();
+AIGEN.start(document.querySelector('#ft-panel .ag'));
+</script>
+<script>
+/* PUBX: Flexibel veröffentlichen */
+window.PUBX = (function(){
+  var token = 0, reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function rel(root, el){ var r = root.getBoundingClientRect(), b = el.getBoundingClientRect(); return {x: b.left - r.left, y: b.top - r.top, w: b.width, h: b.height, cx: b.left - r.left + b.width/2, cy: b.top - r.top + b.height/2}; }
+  function ease(t){ return t < .5 ? 4*t*t*t : 1 - Math.pow(-2*t + 2, 3)/2; }
+  function run(root, my){
+    var q = function(s){ return root.querySelector(s); };
+    var pub = q('.pb-pub'), modal = q('.pb-modal'), link = q('.pb-link'), more = q('.pb-more'), rows = [].slice.call(root.querySelectorAll('.pb-row')), pw = q('.pb-pw'), cur = q('.pb-cur');
+    function alive(){ return token === my && document.body.contains(root); }
+    function wait(ms){ return new Promise(function(res, rej){ setTimeout(function(){ alive() ? res() : rej('stop'); }, ms); }); }
+    function tween(ms, fn){ return new Promise(function(res, rej){ var t0 = performance.now(); (function f(now){ if (!alive()) return rej('stop'); var t = Math.min(1, (now - t0)/ms); fn(t); t < 1 ? requestAnimationFrame(f) : res(); })(t0); }); }
+    var cx = 0, cy = 0;
+    function setCur(x, y){ cx = x; cy = y; cur.style.transform = 'translate(' + (x - 6) + 'px,' + (y - 4) + 'px)'; }
+    function moveCur(x, y, ms){ var x0 = cx, y0 = cy; return tween(ms, function(t){ var e = ease(t); setCur(x0 + (x - x0)*e, y0 + (y - y0)*e); }); }
+    async function press(el){ cur.classList.add('press'); if (el) el.classList.add('press'); await wait(150); cur.classList.remove('press'); if (el) el.classList.remove('press'); }
+    function reset(){ modal.classList.remove('on'); link.classList.remove('sel'); more.classList.remove('on'); rows.forEach(function(r){ r.classList.remove('sel'); }); pw.classList.remove('on'); cur.style.opacity = 0; }
+    if (reduce) { reset(); modal.classList.add('on'); link.classList.add('sel'); more.classList.add('on'); rows[0].classList.add('sel'); pw.classList.add('on'); return Promise.resolve(); }
+    return (async function(){
+      while (true) {
+        reset(); await wait(700);
+        setCur(root.clientWidth*.55, root.clientHeight*.7); cur.style.opacity = 1;
+        var P = rel(root, pub); await moveCur(P.cx, P.cy, 900); await press(pub);
+        modal.classList.add('on'); await wait(800);
+        var L = rel(root, link); await moveCur(L.cx, L.cy, 800); await press(link); link.classList.add('sel');
+        await wait(300); more.classList.add('on'); await wait(1100);
+        var R = rel(root, rows[0]); await moveCur(R.x + 18, R.cy, 800); await press(rows[0]); rows[0].classList.add('sel');
+        await wait(350); pw.classList.add('on');
+        await wait(2800);
+        cur.style.opacity = 0; modal.classList.remove('on'); await wait(700);
+      }
+    })();
+  }
+  return { start: function(root){ token++; var my = token; if (root) run(root, my).catch(function(){}); } };
+})();
+PUBX.start(document.querySelector('#ft-panel .pb'));
+</script>
+<script>
+/* MCPX: Steuerung über MCP */
+window.MCPX = (function(){
+  var token = 0, reduce = matchMedia('(prefers-reduced-motion: reduce)').matches, NS = 'http://www.w3.org/2000/svg';
+  function rel(root, el){ var r = root.getBoundingClientRect(), b = el.getBoundingClientRect(); return {x: b.left - r.left, y: b.top - r.top, w: b.width, h: b.height, cx: b.left - r.left + b.width/2, cy: b.top - r.top + b.height/2}; }
+  function ease(t){ return t < .5 ? 4*t*t*t : 1 - Math.pow(-2*t + 2, 3)/2; }
+  function run(root, my){
+    var q = function(s){ return root.querySelector(s); };
+    var svg = q('.mc-svg'), gP = q('.mc-paths'), gD = q('.mc-dots'), claude = q('.mc-claude'), right = q('.mc-r'), badge = q('.mc-badge'), ban = q('.mc-ban'), tt = q('.mc-tt'),
+        blocks = [].slice.call(root.querySelectorAll('.mc-b:not(.mc-new)')), nb = q('.mc-new'), cur = q('.mc-cur');
+    var t0 = root.dataset.t0, t1 = root.dataset.t1;
+    function alive(){ return token === my && document.body.contains(root); }
+    function wait(ms){ return new Promise(function(res, rej){ setTimeout(function(){ alive() ? res() : rej('stop'); }, ms); }); }
+    function tween(ms, fn){ return new Promise(function(res, rej){ var t0 = performance.now(); (function f(now){ if (!alive()) return rej('stop'); var t = Math.min(1, (now - t0)/ms); fn(t); t < 1 ? requestAnimationFrame(f) : res(); })(t0); }); }
+    var cx = 0, cy = 0;
+    function setCur(x, y){ cx = x; cy = y; cur.style.transform = 'translate(' + (x - 6) + 'px,' + (y - 4) + 'px)'; }
+    function moveCur(x, y, ms){ var x0 = cx, y0 = cy; return tween(ms, function(t){ var e = ease(t); setCur(x0 + (x - x0)*e, y0 + (y - y0)*e); }); }
+    async function press(el){ cur.classList.add('press'); if (el) el.classList.add('press'); await wait(150); cur.classList.remove('press'); if (el) el.classList.remove('press'); }
+    function reset(){ gP.innerHTML = ''; gD.innerHTML = ''; claude.classList.remove('on'); badge.classList.remove('on'); ban.classList.remove('alt'); tt.textContent = t0;
+      blocks.forEach(function(b){ b.style.transform = ''; b.classList.remove('hot'); }); nb.classList.remove('on'); cur.style.opacity = 0; var c = q('.mc-caret'); if (c) c.remove(); }
+    function paths(){
+      var W = root.clientWidth, H = root.clientHeight; svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H);
+      var A = rel(root, claude.querySelector('.mc-ic')), R = rel(root, right), out = [];
+      var vertical = R.y > A.y + A.h + 10; // Handy: Creator unter der MCP-Kachel
+      [-.28, 0, .28].forEach(function(k, i){
+        var sx, sy, ex, ey, d;
+        if (!vertical) { sx = A.x + A.w + 4; sy = A.cy + k*A.h*.5; ex = R.x - 2; ey = R.y + R.h*(.3 + .2*i);
+          d = 'M' + sx + ' ' + sy + ' C ' + (sx + (ex - sx)*.55) + ' ' + (sy - 40 + i*40) + ', ' + (sx + (ex - sx)*.45) + ' ' + (ey + 30 - i*30) + ', ' + ex + ' ' + ey; }
+        else { sx = A.cx + k*A.w; sy = A.y + A.h + 4; ex = R.x + R.w*(.3 + .2*i); ey = R.y - 2;
+          d = 'M' + sx + ' ' + sy + ' C ' + (sx - 30 + i*30) + ' ' + (sy + (ey - sy)*.6) + ', ' + (ex + 20 - i*20) + ' ' + (sy + (ey - sy)*.4) + ', ' + ex + ' ' + ey; }
+        var p = document.createElementNS(NS, 'path'); p.setAttribute('d', d); p.setAttribute('stroke', 'url(#mcG)'); p.style.opacity = .85; gP.appendChild(p);
+        var L = p.getTotalLength(); p.style.strokeDasharray = L; p.style.strokeDashoffset = L; out.push({p: p, L: L});
+      });
+      return out;
+    }
+    function dots(P, ms){
+      // Datenpunkte mit Glow: hin (orange) und zurück (blau), versetzt
+      var list = [];
+      P.forEach(function(o, i){ for (var k = 0; k < 3; k++) { var c = document.createElementNS(NS, 'circle'); c.setAttribute('r', 3.2); var back = (k + i) % 2 === 1; c.setAttribute('fill', back ? '#7aa7ff' : '#ffb08a'); gD.appendChild(c); list.push({c: c, o: o, back: back, off: (k/3 + i*.13) % 1, sp: .9 + .25*((i + k) % 3)}); } });
+      return tween(ms, function(t){ list.forEach(function(d){ var u = (t*ms/1000*d.sp*.55 + d.off) % 1; var s = d.back ? 1 - u : u; var pt = d.o.p.getPointAtLength(s*d.o.L); d.c.setAttribute('cx', pt.x); d.c.setAttribute('cy', pt.y); d.c.style.opacity = Math.sin(Math.PI*u); }); });
+    }
+    if (reduce) { reset(); claude.classList.add('on'); badge.classList.add('on'); tt.textContent = t1; nb.classList.add('on'); var P0 = paths(); P0.forEach(function(o){ o.p.style.strokeDashoffset = 0; }); return Promise.resolve(); }
+    async function creatorBusy(){
+      // schnell nacheinander: Titel schreibt, Blöcke tauschen, neuer Block, Farbe wechselt
+      await wait(350); badge.classList.add('on');
+      var caret = document.createElement('span'); caret.className = 'mc-caret'; tt.after(caret);
+      for (var i = t0.length; i <= t1.length; i++) { tt.textContent = t1.slice(0, i); await wait(55); }
+      caret.remove(); await wait(250);
+      var a = blocks[0], b = blocks[1], ra = rel(root, a), rb = rel(root, b), dy = rb.y - ra.y;
+      a.classList.add('hot'); b.classList.add('hot'); a.style.transform = 'translateY(' + dy + 'px)'; b.style.transform = 'translateY(' + (-dy) + 'px)';
+      await wait(550); a.classList.remove('hot'); b.classList.remove('hot');
+      nb.classList.add('on'); nb.classList.add('hot'); await wait(450); nb.classList.remove('hot');
+      ban.classList.add('alt'); await wait(500);
+      var c = blocks[2]; c.classList.add('hot'); c.querySelector('i').style.width = '45%'; await wait(300); c.querySelector('i').style.width = ''; c.classList.remove('hot');
+    }
+    return (async function(){
+      await (document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve());
+      while (true) {
+        reset(); await wait(600);
+        var C = rel(root, claude.querySelector('.mc-ic'));
+        setCur(root.clientWidth*.5, root.clientHeight*.9); cur.style.opacity = 1;
+        await moveCur(C.cx + 4, C.cy + 4, 900); await press(claude); claude.classList.add('on');
+        await moveCur(C.cx + 30, C.cy + 60, 400); cur.style.opacity = 0;
+        // Linien ziehen sich zum Creator
+        var P = paths();
+        await tween(900, function(t){ var e = ease(t); P.forEach(function(o, i){ var k = Math.max(0, Math.min(1, e*1.25 - i*.12)); o.p.style.strokeDashoffset = o.L*(1 - k); }); });
+        // Daten fließen, Creator arbeitet
+        await Promise.all([dots(P, 4200), creatorBusy()]);
+        await tween(500, function(t){ gP.style.opacity = 1 - t; gD.style.opacity = 1 - t; });
+        gP.style.opacity = 1; gD.style.opacity = 1; gD.innerHTML = '';
+        await wait(1800);
+      }
+    })();
+  }
+  return { start: function(root){ token++; var my = token; if (root) run(root, my).catch(function(){}); } };
+})();
+MCPX.start(document.querySelector('#ft-panel .mc'));
+</script>
+<script>
+/* FIGX: Figma Import auf den Open Canvas */
+window.FIGX = (function(){
+  var token = 0, reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function rel(root, el){ var r = root.getBoundingClientRect(), b = el.getBoundingClientRect(); return {x: b.left - r.left, y: b.top - r.top, w: b.width, h: b.height, cx: b.left - r.left + b.width/2, cy: b.top - r.top + b.height/2}; }
+  function ease(t){ return t < .5 ? 4*t*t*t : 1 - Math.pow(-2*t + 2, 3)/2; }
+  function run(root, my){
+    var q = function(s){ return root.querySelector(s); };
+    var btns = q('.fg-btns'), main = q('.fg-b.main'), art = q('.fg-art'), cv = q('.fg-cv'), cur = q('.fg-cur'),
+        img = q('.fg-img'), title = q('.fg-t'), chip = q('.fg-c3'), els = [].slice.call(root.querySelectorAll('.fg-el'));
+    function alive(){ return token === my && document.body.contains(root); }
+    function wait(ms){ return new Promise(function(res, rej){ setTimeout(function(){ alive() ? res() : rej('stop'); }, ms); }); }
+    function tween(ms, fn){ return new Promise(function(res, rej){ var t0 = performance.now(); (function f(now){ if (!alive()) return rej('stop'); var t = Math.min(1, (now - t0)/ms); fn(t); t < 1 ? requestAnimationFrame(f) : res(); })(t0); }); }
+    var cx = 0, cy = 0;
+    function setCur(x, y){ cx = x; cy = y; cur.style.transform = 'translate(' + (x - 6) + 'px,' + (y - 4) + 'px)'; }
+    function moveCur(x, y, ms){ var x0 = cx, y0 = cy; return tween(ms, function(t){ var e = ease(t); setCur(x0 + (x - x0)*e, y0 + (y - y0)*e); }); }
+    async function press(el){ cur.classList.add('press'); if (el) el.classList.add('press'); await wait(150); cur.classList.remove('press'); if (el) el.classList.remove('press'); }
+    function reset(){ btns.classList.remove('off'); art.style.transition = ''; art.style.opacity = 0; els.forEach(function(e){ e.style.transform = ''; e.classList.remove('sel'); }); cur.style.opacity = 0; }
+    async function drag(el, dxf, dyf){
+      // Element frei auf dem Canvas verschieben (Anteile der Canvas-Größe)
+      var R = rel(root, el), C = rel(root, cv), dx = C.w*dxf, dy = C.h*dyf;
+      await moveCur(R.cx, R.cy, 700); el.classList.add('sel'); await press();
+      var x0 = cx, y0 = cy;
+      await tween(950, function(t){ var e = ease(t); el.style.transform = 'translate(' + dx*e + 'px,' + dy*e + 'px)'; setCur(x0 + dx*e, y0 + dy*e); });
+      await wait(250); el.classList.remove('sel');
+    }
+    if (reduce) { reset(); btns.classList.add('off'); art.style.opacity = 1; return Promise.resolve(); }
+    return (async function(){
+      await (document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve());
+      while (true) {
+        reset(); await wait(700);
+        var M = rel(root, main); setCur(root.clientWidth*.5, root.clientHeight*.95); cur.style.opacity = 1;
+        await moveCur(M.cx, M.cy, 900); await press(main);
+        btns.classList.add('off'); await moveCur(root.clientWidth*.95, root.clientHeight*.9, 500); cur.style.opacity = 0; await wait(150);
+        // Frame entsteht mit dem generativen Effekt (erst Endzustand, dann zeichnen)
+        art.style.opacity = 1;
+        if (window.GENFX) { try { var r = GENFX.generate(art, { mode: 'skeleton', parent: root, duration: 2400 }); if (r && r.finished) await Promise.race([r.finished, wait(3200)]); else await wait(2400); } catch (e) { await wait(400); } }
+        await wait(500); cur.style.opacity = 1;
+        // Elemente frei verschieben
+        await drag(img, .27, .12);
+        await drag(title, 0, .14);
+        await drag(chip, .34, .08);
+        await moveCur(root.clientWidth*.95, root.clientHeight*.95, 700); cur.style.opacity = 0;
+        await wait(2200);
+        art.style.transition = 'opacity .5s'; art.style.opacity = 0; await wait(550);
+      }
+    })();
+  }
+  return { start: function(root){ token++; var my = token; if (root) run(root, my).catch(function(){}); } };
+})();
+FIGX.start(document.querySelector('#ft-panel .fg'));
 </script>
 <div id="site-footer"><!-- partial:footer:start -->
 <footer class="text-white bg-gray-900 border-black/5 border-t relative">
